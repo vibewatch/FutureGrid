@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-07T13:33:39.174Z",
+  "generatedAt": "2026-12-07T17:57:16.548Z",
   "source": {
     "name": "Yahoo Finance chart JSON endpoint",
     "endpointTemplate": "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?period1={unixStart}&period2={unixEnd}&interval=1d&events=history&includeAdjustedClose=true",
@@ -210,22 +210,30 @@
         "close": 762.63
       },
       {
-        "date": "2026-10-07",
-        "close": 775.91
+        "date": "2026-10-30",
+        "close": 755.72
+      },
+      {
+        "date": "2026-11-30",
+        "close": 732.92
+      },
+      {
+        "date": "2026-12-07",
+        "close": 719.11
       }
     ],
     "metrics": {
       "startDate": "2022-11-30",
-      "latestDate": "2026-10-07",
-      "totalReturn": 1.004552,
+      "latestDate": "2026-12-07",
+      "totalReturn": 0.85781,
       "benchmarkReturn": null,
       "excessReturn": null,
-      "annualizedVolatility": 0.149341,
+      "annualizedVolatility": 0.153969,
       "maxDrawdown": -0.187552,
-      "latestClose": 775.91,
-      "observationCount": 966,
-      "ytdReturn": 0.144621,
-      "oneYearReturn": 0.172108
+      "latestClose": 719.11,
+      "observationCount": 1008,
+      "ytdReturn": 0.060829,
+      "oneYearReturn": 0.063248
     },
     "dataQualityNotes": [
       "Yahoo SPY chart observations use adjusted close when available.",
@@ -435,22 +443,30 @@
           "close": 110.97
         },
         {
-          "date": "2026-10-07",
-          "close": 111.39
+          "date": "2026-10-30",
+          "close": 99.9
+        },
+        {
+          "date": "2026-11-30",
+          "close": 109.26
+        },
+        {
+          "date": "2026-12-07",
+          "close": 110.08
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 1.259528,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": 0.254976,
-        "annualizedVolatility": 0.17929,
+        "latestDate": "2026-12-07",
+        "totalReturn": 1.232955,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": 0.375145,
+        "annualizedVolatility": 0.182411,
         "maxDrawdown": -0.179708,
-        "latestClose": 111.39,
-        "observationCount": 966,
-        "ytdReturn": -0.038448,
-        "oneYearReturn": -0.028353
+        "latestClose": 110.08,
+        "observationCount": 1008,
+        "ytdReturn": -0.049756,
+        "oneYearReturn": -0.041432
       },
       "marketAiSensitivityScore": 99.5,
       "classification": "High descriptive sensitivity",
@@ -462,7 +478,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLC chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 54 occupations across 3 FutureGrid sector label(s).",
         "Sparse/coarse occupation mapping; interpret exposure alignment with extra caution."
       ]
@@ -671,22 +687,30 @@
           "close": 195.75
         },
         {
-          "date": "2026-10-07",
-          "close": 200.44
+          "date": "2026-10-30",
+          "close": 179.51
+        },
+        {
+          "date": "2026-11-30",
+          "close": 161.85
+        },
+        {
+          "date": "2026-12-07",
+          "close": 156.23
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 2.032686,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": 1.028134,
-        "annualizedVolatility": 0.240545,
-        "maxDrawdown": -0.256563,
-        "latestClose": 200.44,
-        "observationCount": 966,
-        "ytdReturn": 0.394061,
-        "oneYearReturn": 0.410446
+        "latestDate": "2026-12-07",
+        "totalReturn": 1.363708,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": 0.505898,
+        "annualizedVolatility": 0.255278,
+        "maxDrawdown": -0.262327,
+        "latestClose": 156.23,
+        "observationCount": 1008,
+        "ytdReturn": 0.086546,
+        "oneYearReturn": 0.063648
       },
       "marketAiSensitivityScore": 94.6,
       "classification": "High descriptive sensitivity",
@@ -698,7 +722,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLK chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 101 occupations across 5 FutureGrid sector label(s)."
       ]
     },
@@ -906,34 +930,42 @@
           "close": 53.4
         },
         {
-          "date": "2026-10-07",
-          "close": 53.51
+          "date": "2026-10-30",
+          "close": 56.51
+        },
+        {
+          "date": "2026-11-30",
+          "close": 56.87
+        },
+        {
+          "date": "2026-12-07",
+          "close": 56.27
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.575108,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.429444,
-        "annualizedVolatility": 0.162926,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.656412,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.201398,
+        "annualizedVolatility": 0.164128,
         "maxDrawdown": -0.162703,
-        "latestClose": 53.51,
-        "observationCount": 966,
-        "ytdReturn": -0.014028,
-        "oneYearReturn": 0.010763
+        "latestClose": 56.27,
+        "observationCount": 1008,
+        "ytdReturn": 0.036865,
+        "oneYearReturn": 0.0687
       },
-      "marketAiSensitivityScore": 35,
-      "classification": "Low descriptive sensitivity",
+      "marketAiSensitivityScore": 41.3,
+      "classification": "Moderate descriptive sensitivity",
       "scoreComponents": {
-        "normalizedExcessReturn": 0,
+        "normalizedExcessReturn": 0.0972,
         "normalizedAIExposure": 1,
         "excessReturnWeight": 0.65,
         "aiExposureWeight": 0.35
       },
       "dataQualityNotes": [
         "Yahoo XLF chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 121 occupations across 5 FutureGrid sector label(s)."
       ]
     },
@@ -1142,22 +1174,30 @@
           "close": 40.91
         },
         {
-          "date": "2026-10-07",
-          "close": 40.97
+          "date": "2026-10-30",
+          "close": 43.17
+        },
+        {
+          "date": "2026-11-30",
+          "close": 43.69
+        },
+        {
+          "date": "2026-12-07",
+          "close": 44.33
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.199442,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.80511,
-        "annualizedVolatility": 0.172808,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.297664,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.560146,
+        "annualizedVolatility": 0.172914,
         "maxDrawdown": -0.211289,
-        "latestClose": 40.97,
-        "observationCount": 966,
-        "ytdReturn": 0.039054,
-        "oneYearReturn": 0.021324
+        "latestClose": 44.33,
+        "observationCount": 1008,
+        "ytdReturn": 0.124142,
+        "oneYearReturn": 0.126385
       },
       "marketAiSensitivityScore": 27.1,
       "classification": "Low descriptive sensitivity",
@@ -1169,7 +1209,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLRE chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 169 occupations across 6 FutureGrid sector label(s)."
       ]
     },
@@ -1379,270 +1419,43 @@
           "close": 108.84
         },
         {
-          "date": "2026-10-07",
-          "close": 111.34
+          "date": "2026-10-30",
+          "close": 115.38
+        },
+        {
+          "date": "2026-11-30",
+          "close": 120.29
+        },
+        {
+          "date": "2026-12-07",
+          "close": 117.33
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.576827,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.427725,
-        "annualizedVolatility": 0.208018,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.661729,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.196081,
+        "annualizedVolatility": 0.210441,
         "maxDrawdown": -0.260074,
-        "latestClose": 111.34,
-        "observationCount": 966,
-        "ytdReturn": -0.053383,
-        "oneYearReturn": -0.047482
+        "latestClose": 117.33,
+        "observationCount": 1008,
+        "ytdReturn": -0.002413,
+        "oneYearReturn": 0.002614
       },
-      "marketAiSensitivityScore": 15.9,
+      "marketAiSensitivityScore": 22.9,
       "classification": "Low descriptive sensitivity",
       "scoreComponents": {
-        "normalizedExcessReturn": 0,
+        "normalizedExcessReturn": 0.1078,
         "normalizedAIExposure": 0.454,
         "excessReturnWeight": 0.65,
         "aiExposureWeight": 0.35
       },
       "dataQualityNotes": [
         "Yahoo XLY chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 119 occupations across 7 FutureGrid sector label(s)."
-      ]
-    },
-    {
-      "id": "xlp",
-      "name": "Consumer Staples",
-      "ticker": "XLP",
-      "mappedOccupationSectors": [
-        "Farming, Fishing, and Forestry",
-        "Food Preparation",
-        "Food Preparation and Serving Related",
-        "Production",
-        "Sales and Related"
-      ],
-      "mappedOccupationCount": 144,
-      "mappedEmployment": 32643020,
-      "employmentWeightedAIExposure": 0.10645,
-      "prices": [
-        {
-          "date": "2022-11-30",
-          "close": 69.35
-        },
-        {
-          "date": "2022-12-30",
-          "close": 67.46
-        },
-        {
-          "date": "2023-01-31",
-          "close": 66.73
-        },
-        {
-          "date": "2023-02-28",
-          "close": 65.18
-        },
-        {
-          "date": "2023-03-31",
-          "close": 67.93
-        },
-        {
-          "date": "2023-04-28",
-          "close": 70.41
-        },
-        {
-          "date": "2023-05-31",
-          "close": 66.08
-        },
-        {
-          "date": "2023-06-30",
-          "close": 67.92
-        },
-        {
-          "date": "2023-07-31",
-          "close": 69.37
-        },
-        {
-          "date": "2023-08-31",
-          "close": 66.63
-        },
-        {
-          "date": "2023-09-29",
-          "close": 63.44
-        },
-        {
-          "date": "2023-10-31",
-          "close": 62.56
-        },
-        {
-          "date": "2023-11-30",
-          "close": 65.14
-        },
-        {
-          "date": "2023-12-29",
-          "close": 66.91
-        },
-        {
-          "date": "2024-01-31",
-          "close": 67.74
-        },
-        {
-          "date": "2024-02-29",
-          "close": 69.16
-        },
-        {
-          "date": "2024-03-28",
-          "close": 71.45
-        },
-        {
-          "date": "2024-04-30",
-          "close": 70.65
-        },
-        {
-          "date": "2024-05-31",
-          "close": 72.37
-        },
-        {
-          "date": "2024-06-28",
-          "close": 72.2
-        },
-        {
-          "date": "2024-07-31",
-          "close": 73.4
-        },
-        {
-          "date": "2024-08-30",
-          "close": 77.79
-        },
-        {
-          "date": "2024-09-30",
-          "close": 78.67
-        },
-        {
-          "date": "2024-10-31",
-          "close": 75.94
-        },
-        {
-          "date": "2024-11-29",
-          "close": 78.88
-        },
-        {
-          "date": "2024-12-31",
-          "close": 75.07
-        },
-        {
-          "date": "2025-01-31",
-          "close": 75.43
-        },
-        {
-          "date": "2025-02-28",
-          "close": 79.34
-        },
-        {
-          "date": "2025-03-31",
-          "close": 78.41
-        },
-        {
-          "date": "2025-04-30",
-          "close": 78.56
-        },
-        {
-          "date": "2025-05-30",
-          "close": 79.52
-        },
-        {
-          "date": "2025-06-30",
-          "close": 78.27
-        },
-        {
-          "date": "2025-07-31",
-          "close": 77.12
-        },
-        {
-          "date": "2025-08-29",
-          "close": 78.09
-        },
-        {
-          "date": "2025-09-30",
-          "close": 76.28
-        },
-        {
-          "date": "2025-10-31",
-          "close": 74.24
-        },
-        {
-          "date": "2025-11-28",
-          "close": 77.25
-        },
-        {
-          "date": "2025-12-31",
-          "close": 76.21
-        },
-        {
-          "date": "2026-01-30",
-          "close": 81.93
-        },
-        {
-          "date": "2026-02-27",
-          "close": 88.31
-        },
-        {
-          "date": "2026-03-31",
-          "close": 80.88
-        },
-        {
-          "date": "2026-04-30",
-          "close": 83.18
-        },
-        {
-          "date": "2026-05-29",
-          "close": 81.8
-        },
-        {
-          "date": "2026-06-30",
-          "close": 82.53
-        },
-        {
-          "date": "2026-07-31",
-          "close": 84.49
-        },
-        {
-          "date": "2026-08-31",
-          "close": 84.42
-        },
-        {
-          "date": "2026-09-30",
-          "close": 80.6
-        },
-        {
-          "date": "2026-10-07",
-          "close": 82.18
-        }
-      ],
-      "metrics": {
-        "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.184957,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.819595,
-        "annualizedVolatility": 0.125485,
-        "maxDrawdown": -0.133655,
-        "latestClose": 82.18,
-        "observationCount": 966,
-        "ytdReturn": 0.078173,
-        "oneYearReturn": 0.080011
-      },
-      "marketAiSensitivityScore": 12.2,
-      "classification": "Low descriptive sensitivity",
-      "scoreComponents": {
-        "normalizedExcessReturn": 0,
-        "normalizedAIExposure": 0.3487,
-        "excessReturnWeight": 0.65,
-        "aiExposureWeight": 0.35
-      },
-      "dataQualityNotes": [
-        "Yahoo XLP chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
-        "Occupation mapping covers 144 occupations across 5 FutureGrid sector label(s)."
       ]
     },
     {
@@ -1853,35 +1666,286 @@
           "close": 166.98
         },
         {
-          "date": "2026-10-07",
-          "close": 169.8
+          "date": "2026-10-30",
+          "close": 167.4
+        },
+        {
+          "date": "2026-11-30",
+          "close": 166.95
+        },
+        {
+          "date": "2026-12-07",
+          "close": 166.47
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.770279,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.234273,
-        "annualizedVolatility": 0.163876,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.735562,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.122248,
+        "annualizedVolatility": 0.168191,
         "maxDrawdown": -0.184907,
-        "latestClose": 169.8,
-        "observationCount": 966,
-        "ytdReturn": 0.083396,
-        "oneYearReturn": 0.113394
+        "latestClose": 166.47,
+        "observationCount": 1008,
+        "ytdReturn": 0.062149,
+        "oneYearReturn": 0.090569
       },
-      "marketAiSensitivityScore": 4.5,
+      "marketAiSensitivityScore": 19,
       "classification": "Low descriptive sensitivity",
       "scoreComponents": {
-        "normalizedExcessReturn": 0.0315,
+        "normalizedExcessReturn": 0.2555,
         "normalizedAIExposure": 0.0689,
         "excessReturnWeight": 0.65,
         "aiExposureWeight": 0.35
       },
       "dataQualityNotes": [
         "Yahoo XLI chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 338 occupations across 9 FutureGrid sector label(s)."
+      ]
+    },
+    {
+      "id": "xlp",
+      "name": "Consumer Staples",
+      "ticker": "XLP",
+      "mappedOccupationSectors": [
+        "Farming, Fishing, and Forestry",
+        "Food Preparation",
+        "Food Preparation and Serving Related",
+        "Production",
+        "Sales and Related"
+      ],
+      "mappedOccupationCount": 144,
+      "mappedEmployment": 32643020,
+      "employmentWeightedAIExposure": 0.10645,
+      "prices": [
+        {
+          "date": "2022-11-30",
+          "close": 69.35
+        },
+        {
+          "date": "2022-12-30",
+          "close": 67.46
+        },
+        {
+          "date": "2023-01-31",
+          "close": 66.73
+        },
+        {
+          "date": "2023-02-28",
+          "close": 65.18
+        },
+        {
+          "date": "2023-03-31",
+          "close": 67.93
+        },
+        {
+          "date": "2023-04-28",
+          "close": 70.41
+        },
+        {
+          "date": "2023-05-31",
+          "close": 66.08
+        },
+        {
+          "date": "2023-06-30",
+          "close": 67.92
+        },
+        {
+          "date": "2023-07-31",
+          "close": 69.37
+        },
+        {
+          "date": "2023-08-31",
+          "close": 66.63
+        },
+        {
+          "date": "2023-09-29",
+          "close": 63.44
+        },
+        {
+          "date": "2023-10-31",
+          "close": 62.56
+        },
+        {
+          "date": "2023-11-30",
+          "close": 65.14
+        },
+        {
+          "date": "2023-12-29",
+          "close": 66.91
+        },
+        {
+          "date": "2024-01-31",
+          "close": 67.74
+        },
+        {
+          "date": "2024-02-29",
+          "close": 69.16
+        },
+        {
+          "date": "2024-03-28",
+          "close": 71.45
+        },
+        {
+          "date": "2024-04-30",
+          "close": 70.65
+        },
+        {
+          "date": "2024-05-31",
+          "close": 72.37
+        },
+        {
+          "date": "2024-06-28",
+          "close": 72.2
+        },
+        {
+          "date": "2024-07-31",
+          "close": 73.4
+        },
+        {
+          "date": "2024-08-30",
+          "close": 77.79
+        },
+        {
+          "date": "2024-09-30",
+          "close": 78.67
+        },
+        {
+          "date": "2024-10-31",
+          "close": 75.94
+        },
+        {
+          "date": "2024-11-29",
+          "close": 78.88
+        },
+        {
+          "date": "2024-12-31",
+          "close": 75.07
+        },
+        {
+          "date": "2025-01-31",
+          "close": 75.43
+        },
+        {
+          "date": "2025-02-28",
+          "close": 79.34
+        },
+        {
+          "date": "2025-03-31",
+          "close": 78.41
+        },
+        {
+          "date": "2025-04-30",
+          "close": 78.56
+        },
+        {
+          "date": "2025-05-30",
+          "close": 79.52
+        },
+        {
+          "date": "2025-06-30",
+          "close": 78.27
+        },
+        {
+          "date": "2025-07-31",
+          "close": 77.12
+        },
+        {
+          "date": "2025-08-29",
+          "close": 78.09
+        },
+        {
+          "date": "2025-09-30",
+          "close": 76.28
+        },
+        {
+          "date": "2025-10-31",
+          "close": 74.24
+        },
+        {
+          "date": "2025-11-28",
+          "close": 77.25
+        },
+        {
+          "date": "2025-12-31",
+          "close": 76.21
+        },
+        {
+          "date": "2026-01-30",
+          "close": 81.93
+        },
+        {
+          "date": "2026-02-27",
+          "close": 88.31
+        },
+        {
+          "date": "2026-03-31",
+          "close": 80.88
+        },
+        {
+          "date": "2026-04-30",
+          "close": 83.18
+        },
+        {
+          "date": "2026-05-29",
+          "close": 81.8
+        },
+        {
+          "date": "2026-06-30",
+          "close": 82.53
+        },
+        {
+          "date": "2026-07-31",
+          "close": 84.49
+        },
+        {
+          "date": "2026-08-31",
+          "close": 84.42
+        },
+        {
+          "date": "2026-09-30",
+          "close": 80.6
+        },
+        {
+          "date": "2026-10-30",
+          "close": 89.42
+        },
+        {
+          "date": "2026-11-30",
+          "close": 91.21
+        },
+        {
+          "date": "2026-12-07",
+          "close": 92.59
+        }
+      ],
+      "metrics": {
+        "startDate": "2022-11-30",
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.335059,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.522751,
+        "annualizedVolatility": 0.129654,
+        "maxDrawdown": -0.133655,
+        "latestClose": 92.59,
+        "observationCount": 1008,
+        "ytdReturn": 0.214749,
+        "oneYearReturn": 0.222606
+      },
+      "marketAiSensitivityScore": 12.2,
+      "classification": "Low descriptive sensitivity",
+      "scoreComponents": {
+        "normalizedExcessReturn": 0,
+        "normalizedAIExposure": 0.3487,
+        "excessReturnWeight": 0.65,
+        "aiExposureWeight": 0.35
+      },
+      "dataQualityNotes": [
+        "Yahoo XLP chart observations use adjusted close when available.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
+        "Occupation mapping covers 144 occupations across 5 FutureGrid sector label(s)."
       ]
     },
     {
@@ -2087,22 +2151,30 @@
           "close": 168.42
         },
         {
-          "date": "2026-10-07",
-          "close": 168.28
+          "date": "2026-10-30",
+          "close": 184.87
+        },
+        {
+          "date": "2026-11-30",
+          "close": 183.3
+        },
+        {
+          "date": "2026-12-07",
+          "close": 184.99
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.293301,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.711251,
-        "annualizedVolatility": 0.141727,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.421686,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.436124,
+        "annualizedVolatility": 0.145733,
         "maxDrawdown": -0.17109,
-        "latestClose": 168.28,
-        "observationCount": 966,
-        "ytdReturn": 0.095534,
-        "oneYearReturn": 0.186244
+        "latestClose": 184.99,
+        "observationCount": 1008,
+        "ytdReturn": 0.204287,
+        "oneYearReturn": 0.242001
       },
       "marketAiSensitivityScore": 3.2,
       "classification": "Low descriptive sensitivity",
@@ -2114,7 +2186,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLV chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 93 occupations across 4 FutureGrid sector label(s)."
       ]
     },
@@ -2322,22 +2394,30 @@
           "close": 61.5
         },
         {
-          "date": "2026-10-07",
-          "close": 64.43
+          "date": "2026-10-30",
+          "close": 70.02
+        },
+        {
+          "date": "2026-11-30",
+          "close": 62.22
+        },
+        {
+          "date": "2026-12-07",
+          "close": 62.7
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.612136,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.392416,
-        "annualizedVolatility": 0.223945,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.568845,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.288965,
+        "annualizedVolatility": 0.226033,
         "maxDrawdown": -0.201373,
-        "latestClose": 64.43,
-        "observationCount": 966,
-        "ytdReturn": 0.439251,
-        "oneYearReturn": 0.480878
+        "latestClose": 62.7,
+        "observationCount": 1008,
+        "ytdReturn": 0.400603,
+        "oneYearReturn": 0.419695
       },
       "marketAiSensitivityScore": 0.6,
       "classification": "Low descriptive sensitivity",
@@ -2349,7 +2429,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLE chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 186 occupations across 5 FutureGrid sector label(s)."
       ]
     },
@@ -2557,22 +2637,30 @@
           "close": 39.44
         },
         {
-          "date": "2026-10-07",
-          "close": 40.96
+          "date": "2026-10-30",
+          "close": 43.43
+        },
+        {
+          "date": "2026-11-30",
+          "close": 43.56
+        },
+        {
+          "date": "2026-12-07",
+          "close": 44.06
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.29426,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.710292,
-        "annualizedVolatility": 0.16385,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.392226,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.465584,
+        "annualizedVolatility": 0.162887,
         "maxDrawdown": -0.201975,
-        "latestClose": 40.96,
-        "observationCount": 966,
-        "ytdReturn": -0.031731,
-        "oneYearReturn": -0.0658
+        "latestClose": 44.06,
+        "observationCount": 1008,
+        "ytdReturn": 0.04156,
+        "oneYearReturn": 0.060663
       },
       "marketAiSensitivityScore": 0.6,
       "classification": "Low descriptive sensitivity",
@@ -2584,7 +2672,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLU chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 186 occupations across 5 FutureGrid sector label(s)."
       ]
     },
@@ -2793,22 +2881,30 @@
           "close": 48.7
         },
         {
-          "date": "2026-10-07",
-          "close": 49.29
+          "date": "2026-10-30",
+          "close": 52.74
+        },
+        {
+          "date": "2026-11-30",
+          "close": 51.84
+        },
+        {
+          "date": "2026-12-07",
+          "close": 51.76
         }
       ],
       "metrics": {
         "startDate": "2022-11-30",
-        "latestDate": "2026-10-07",
-        "totalReturn": 0.287727,
-        "benchmarkReturn": 1.004552,
-        "excessReturn": -0.716825,
-        "annualizedVolatility": 0.173607,
+        "latestDate": "2026-12-07",
+        "totalReturn": 0.352264,
+        "benchmarkReturn": 0.85781,
+        "excessReturn": -0.505546,
+        "annualizedVolatility": 0.17531,
         "maxDrawdown": -0.231658,
-        "latestClose": 49.29,
-        "observationCount": 966,
-        "ytdReturn": 0.082349,
-        "oneYearReturn": 0.122246
+        "latestClose": 51.76,
+        "observationCount": 1008,
+        "ytdReturn": 0.136593,
+        "oneYearReturn": 0.211828
       },
       "marketAiSensitivityScore": 0,
       "classification": "Low descriptive sensitivity",
@@ -2820,7 +2916,7 @@
       },
       "dataQualityNotes": [
         "Yahoo XLB chart observations use adjusted close when available.",
-        "Metrics use 966 daily observations; prices are monthly downsampled for UI size.",
+        "Metrics use 1008 daily observations; prices are monthly downsampled for UI size.",
         "Occupation mapping covers 245 occupations across 6 FutureGrid sector label(s)."
       ]
     }
@@ -2829,7 +2925,7 @@
     "sectorCount": 11,
     "requestedSectorCount": 11,
     "omittedTickers": [],
-    "latestDate": "2026-10-07",
+    "latestDate": "2026-12-07",
     "windowStart": "2022-11-30",
     "topSectors": [
       {
@@ -2837,7 +2933,7 @@
         "name": "Communication Services",
         "ticker": "XLC",
         "marketAiSensitivityScore": 99.5,
-        "excessReturn": 0.254976,
+        "excessReturn": 0.375145,
         "employmentWeightedAIExposure": 0.261199
       },
       {
@@ -2845,15 +2941,15 @@
         "name": "Technology",
         "ticker": "XLK",
         "marketAiSensitivityScore": 94.6,
-        "excessReturn": 1.028134,
+        "excessReturn": 0.505898,
         "employmentWeightedAIExposure": 0.2272
       },
       {
         "id": "xlf",
         "name": "Financials",
         "ticker": "XLF",
-        "marketAiSensitivityScore": 35,
-        "excessReturn": -0.429444,
+        "marketAiSensitivityScore": 41.3,
+        "excessReturn": -0.201398,
         "employmentWeightedAIExposure": 0.264338
       },
       {
@@ -2861,15 +2957,15 @@
         "name": "Real Estate",
         "ticker": "XLRE",
         "marketAiSensitivityScore": 27.1,
-        "excessReturn": -0.80511,
+        "excessReturn": -0.560146,
         "employmentWeightedAIExposure": 0.209519
       },
       {
         "id": "xly",
         "name": "Consumer Discretionary",
         "ticker": "XLY",
-        "marketAiSensitivityScore": 15.9,
-        "excessReturn": -0.427725,
+        "marketAiSensitivityScore": 22.9,
+        "excessReturn": -0.196081,
         "employmentWeightedAIExposure": 0.131974
       }
     ],
@@ -2886,8 +2982,8 @@
     ]
   },
   "meta": {
-    "generatedAt": "2026-10-07T13:33:39.174Z",
-    "asOf": "2026-10-07",
+    "generatedAt": "2026-12-07T17:57:16.548Z",
+    "asOf": "2026-12-07",
     "source": {
       "name": "Yahoo Finance chart JSON endpoint"
     },

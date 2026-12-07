@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-07T13:32:55.137Z",
+  "generatedAt": "2026-12-07T17:56:42.727Z",
   "coverage": "16 live WARN adapters (CA, GA, IN, IA, KY, MD, NJ, NY, NC, OH, OR, PA, TN, TX, VA, WI) plus all-state coverage metadata for 51 jurisdictions; notices are normalized to the latest 10 years where available.",
   "coverageSummary": {
     "totalStates": 51,
@@ -98,7 +98,9 @@
         "earliest": "2026-06-26",
         "latest": "2026-10-05"
       },
-      "buildStatus": "ok",
+      "buildStatus": "preserved",
+      "dataFreshness": "preserved",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
       "adapter": "fetchCA",
       "name": "California WARN Act Notices",
       "publisher": "California Employment Development Department (EDD)",
@@ -110,7 +112,7 @@
         "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx"
       ],
       "notes": "Machine-readable public source is fetched by this pipeline.",
-      "error": null
+      "error": "All CA WARN xlsx URLs failed"
     },
     {
       "state": "CO",
@@ -302,10 +304,10 @@
       "sourceStatus": "live",
       "sourceType": "html",
       "recordsIncluded": true,
-      "notices": 535,
+      "notices": 539,
       "dateRange": {
         "earliest": "2016-01-19",
-        "latest": "2026-09-30"
+        "latest": "2026-11-12"
       },
       "buildStatus": "ok",
       "adapter": "fetchIN",
@@ -327,10 +329,10 @@
       "sourceStatus": "live",
       "sourceType": "xlsx",
       "recordsIncluded": true,
-      "notices": 571,
+      "notices": 581,
       "dateRange": {
-        "earliest": "2021-10-06",
-        "latest": "2026-09-30"
+        "earliest": "2022-01-26",
+        "latest": "2026-12-03"
       },
       "buildStatus": "ok",
       "adapter": "fetchIA",
@@ -435,10 +437,10 @@
       "sourceStatus": "live",
       "sourceType": "html",
       "recordsIncluded": true,
-      "notices": 1106,
+      "notices": 1129,
       "dateRange": {
         "earliest": "2016-01-05",
-        "latest": "2026-10-01"
+        "latest": "2026-12-03"
       },
       "buildStatus": "ok",
       "adapter": "fetchMD",
@@ -650,10 +652,10 @@
       "sourceStatus": "live",
       "sourceType": "xlsx",
       "recordsIncluded": true,
-      "notices": 1056,
+      "notices": 1070,
       "dateRange": {
         "earliest": "2016-01-01",
-        "latest": "2026-10-01"
+        "latest": "2026-12-01"
       },
       "buildStatus": "ok",
       "adapter": "fetchNJ",
@@ -717,10 +719,10 @@
       "sourceStatus": "live",
       "sourceType": "csv",
       "recordsIncluded": true,
-      "notices": 62,
+      "notices": 72,
       "dateRange": {
         "earliest": "2026-01-07",
-        "latest": "2026-09-28"
+        "latest": "2026-12-01"
       },
       "buildStatus": "ok",
       "adapter": "fetchNC",
@@ -811,7 +813,7 @@
       },
       "buildStatus": "preserved",
       "dataFreshness": "preserved",
-      "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
       "adapter": "fetchOR",
       "name": "Oregon WARN Act Notices",
       "publisher": "Oregon Employment Department",
@@ -831,7 +833,7 @@
       "sourceStatus": "live",
       "sourceType": "html",
       "recordsIncluded": true,
-      "notices": 261,
+      "notices": 270,
       "dateRange": {
         "earliest": null,
         "latest": null
@@ -1000,10 +1002,10 @@
       "sourceStatus": "live",
       "sourceType": "csv",
       "recordsIncluded": true,
-      "notices": 780,
+      "notices": 789,
       "dateRange": {
         "earliest": "2016-01-04",
-        "latest": "2026-10-02"
+        "latest": "2026-12-02"
       },
       "buildStatus": "ok",
       "adapter": "fetchVA",
@@ -1071,7 +1073,7 @@
       },
       "buildStatus": "preserved",
       "dataFreshness": "preserved",
-      "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
       "adapter": "fetchWI",
       "name": "Wisconsin WARN Act Notices",
       "publisher": "Wisconsin Department of Workforce Development",
@@ -1121,7 +1123,10 @@
       "parserConfidence": null,
       "parserNotes": null,
       "notes": null,
-      "license": "Public Domain (state public record)"
+      "license": "Public Domain (state public record)",
+      "dataFreshness": "preserved",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
+      "preservationReason": "live fetch failed after retries: All CA WARN xlsx URLs failed"
     },
     {
       "state": "NJ",
@@ -1208,7 +1213,7 @@
       "notes": null,
       "license": "Public Domain (state public record)",
       "dataFreshness": "preserved",
-      "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
       "preservationReason": "GOOGLE_SHEETS_API_KEY absent"
     },
     {
@@ -1280,7 +1285,7 @@
       "notes": null,
       "license": "Public Domain (state public record)",
       "dataFreshness": "preserved",
-      "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+      "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
       "preservationReason": "live fetch failed after retries: HTTP 403 Forbidden"
     },
     {
@@ -1401,6 +1406,765 @@
   ],
   "notices": [
     {
+      "company": "Andrson Regional Manufacturing, Inc",
+      "county": "Dubuque",
+      "city": "Dubuque",
+      "employees": 53,
+      "noticeDate": "2026-12-03",
+      "effectiveDate": "2027-01-30",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Enterprise Community Partners, Inc.",
+      "county": "Baltimore City",
+      "city": null,
+      "employees": 292,
+      "noticeDate": "2026-12-03",
+      "effectiveDate": "2027-02-01",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Ideal Energy, LLC",
+      "county": "Jefferson",
+      "city": "Fairfield",
+      "employees": 34,
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2026-12-03",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "James River Insurance",
+      "county": null,
+      "city": "Richmond",
+      "employees": 17,
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-30",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Securitas Security Services",
+      "county": null,
+      "city": "Parsippany",
+      "employees": 106,
+      "noticeDate": "2026-12-01",
+      "effectiveDate": "2027-03-31",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Heron Therapeutics, Inc.",
+      "county": "Wake County",
+      "city": "Cary",
+      "employees": 60,
+      "noticeDate": "2026-12-01",
+      "effectiveDate": "2027-01-30",
+      "layoffType": "Layoff Permanent",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Leidos",
+      "county": null,
+      "city": "Ashburn",
+      "employees": 84,
+      "noticeDate": "2026-12-01",
+      "effectiveDate": "2026-12-23",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+      "county": "Polk",
+      "city": "Johnston",
+      "employees": 38,
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+      "county": "Polk",
+      "city": "Johnston",
+      "employees": 3,
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Owens &amp; Minor (Avid Medical LLC)",
+      "county": null,
+      "city": "Toano",
+      "employees": 419,
+      "noticeDate": "2026-11-24",
+      "effectiveDate": "2027-01-29",
+      "layoffType": "Closure",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Firaxis Games, Inc.",
+      "county": "Baltimore County",
+      "city": "Sparks",
+      "employees": 37,
+      "noticeDate": "2026-11-17",
+      "effectiveDate": "2026-01-19",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Full Steam Staffing, LLC",
+      "county": "Howard County",
+      "city": "Laurel",
+      "employees": 357,
+      "noticeDate": "2026-11-17",
+      "effectiveDate": "2026-12-20",
+      "layoffType": "Layoff Temporary",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Huntington Ingalls Mission Technologies",
+      "county": null,
+      "city": "Virginia Beach",
+      "employees": 58,
+      "noticeDate": "2026-11-13",
+      "effectiveDate": "2027-01-05",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Matthew Warren, LLC",
+      "county": null,
+      "city": "Logansport",
+      "employees": 99,
+      "noticeDate": "2026-11-12",
+      "effectiveDate": "2027-01-15",
+      "layoffType": "Closure",
+      "state": "IN",
+      "stateName": "Indiana"
+    },
+    {
+      "company": "TidalHealth Primary Care",
+      "county": "Upper Shore",
+      "city": "Federalsburg",
+      "employees": 5,
+      "noticeDate": "2026-11-12",
+      "effectiveDate": "2026-11-15",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Wells Fargo",
+      "county": "Polk",
+      "city": "West Des Moines",
+      "employees": 24,
+      "noticeDate": "2026-11-10",
+      "effectiveDate": "2027-01-09",
+      "layoffType": "Amendment - Additional Employees",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Wells Fargo",
+      "county": null,
+      "city": "Roanoke",
+      "employees": 88,
+      "noticeDate": "2026-11-10",
+      "effectiveDate": "2027-01-09",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "The Container Store, Inc.",
+      "county": "Susquehanna",
+      "city": "Aberdeen",
+      "employees": 183,
+      "noticeDate": "2026-11-06",
+      "effectiveDate": "2027-01-15",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Stearns Bank NA",
+      "county": "Statewide",
+      "city": null,
+      "employees": 1,
+      "noticeDate": "2026-11-06",
+      "effectiveDate": "2026-11-05",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Mueller Systems, LLC",
+      "county": "Rowan County",
+      "city": "Cleveland",
+      "employees": 70,
+      "noticeDate": "2026-11-04",
+      "effectiveDate": "2028-03-31",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Cedar Valley Medical Specialist",
+      "county": "Black Hawk",
+      "city": "Waterloo",
+      "employees": 31,
+      "noticeDate": "2026-11-03",
+      "effectiveDate": "2026-10-28",
+      "layoffType": "Closing",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "A&G Management Company, Inc.",
+      "county": "Anne Arundel",
+      "city": "Glen Burnie",
+      "employees": 120,
+      "noticeDate": "2026-11-03",
+      "effectiveDate": "2027-01-03",
+      "layoffType": "Mass Layoff - Note: Providing services at 12 locations in Maryland",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Lion Brothers Company, Inc.",
+      "county": "Baltimore County",
+      "city": "Ste A-E Owings Mills",
+      "employees": 30,
+      "noticeDate": "2026-11-03",
+      "effectiveDate": "2027-02-05",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Americold Logistics, LLC",
+      "county": "Susquehanna",
+      "city": "Perryville",
+      "employees": 20,
+      "noticeDate": "2026-11-02",
+      "effectiveDate": "2027-01-01",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "JP Morgan Chase",
+      "county": null,
+      "city": "Jersey City",
+      "employees": 91,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2026-10-30",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "AT&T",
+      "county": null,
+      "city": "Monmouth and Somerset Counties",
+      "employees": 50,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-01-31",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "The Children's Place",
+      "county": null,
+      "city": "Atlantic, Bergen, Camden, Essex, Gloucester, Hudson, Mercer, Middlesex, Monmouth, Morris, Ocean, Passaic, Somerset, Union",
+      "employees": 732,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-04",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "UBS",
+      "county": null,
+      "city": "Weehawken",
+      "employees": 39,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-02",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "county": null,
+      "city": "Whippany",
+      "employees": 75,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-14",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Vonage Holdings",
+      "county": null,
+      "city": "Holmdel",
+      "employees": 84,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-16",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Reovery Centers of America",
+      "county": null,
+      "city": "Mays Landing",
+      "employees": 73,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2026-12-16",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "RWJ Barnabas Health, Inc",
+      "county": null,
+      "city": "West Orange",
+      "employees": 106,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-16",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Novo Nordisk",
+      "county": null,
+      "city": "Plainsboro",
+      "employees": 215,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-02-17",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Apple Auto Mitsubishi",
+      "county": "Susquehanna",
+      "city": "Elkton",
+      "employees": 8,
+      "noticeDate": "2026-11-01",
+      "effectiveDate": "2027-01-01",
+      "layoffType": "Mass Layoff",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Pharmaceutics International, Inc., a Jabil Inc. Company - Hunt Valley",
+      "county": "Baltimore County",
+      "city": "Hunt Valley",
+      "employees": 94,
+      "noticeDate": "2026-10-30",
+      "effectiveDate": "2026-12-29",
+      "layoffType": "Mass Layoff- No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "General Dynamics Information Technology",
+      "county": null,
+      "city": "Herdon",
+      "employees": 153,
+      "noticeDate": "2026-10-30",
+      "effectiveDate": "2026-12-30",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Haynes Furniture Company Inc.",
+      "county": null,
+      "city": "Virginia Beach",
+      "employees": 83,
+      "noticeDate": "2026-10-30",
+      "effectiveDate": "2026-12-07",
+      "layoffType": "Closure",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Family Endeavors, Inc",
+      "county": "Johnson",
+      "city": "Coralville",
+      "employees": 8,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Collins Aerospace",
+      "county": "Linn",
+      "city": "Cedar Rapids",
+      "employees": 31,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-11-30",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Dexter Axle",
+      "county": null,
+      "city": "Elkhart",
+      "employees": 51,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Closure",
+      "state": "IN",
+      "stateName": "Indiana"
+    },
+    {
+      "company": "Family Endeavors, Inc.",
+      "county": "Statewide",
+      "city": null,
+      "employees": 27,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Bull, Shams-Azar, Larkin & Cohen, PA",
+      "county": "Montgomery County",
+      "city": null,
+      "employees": 6,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Endeavors",
+      "county": null,
+      "city": null,
+      "employees": 20,
+      "noticeDate": "2026-10-29",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Closure",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "MPL Intermediate, LLC",
+      "county": null,
+      "city": "Fairland",
+      "employees": 60,
+      "noticeDate": "2026-10-28",
+      "effectiveDate": "2026-12-28",
+      "layoffType": "Layoff",
+      "state": "IN",
+      "stateName": "Indiana"
+    },
+    {
+      "company": "Buitoni",
+      "county": null,
+      "city": "Danville",
+      "employees": 251,
+      "noticeDate": "2026-10-28",
+      "effectiveDate": "2026-12-28",
+      "layoffType": "Closure",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Wells Fargo",
+      "county": "Polk",
+      "city": "West Des Moines",
+      "employees": 86,
+      "noticeDate": "2026-10-27",
+      "effectiveDate": "2026-12-26",
+      "layoffType": "Amendment - Additional Employees",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "CDS Global, Inc",
+      "county": "Polk",
+      "city": "Des Moines",
+      "employees": 51,
+      "noticeDate": "2026-10-26",
+      "effectiveDate": "2026-10-16",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "J. Alexander’s Restaurant, LLC",
+      "county": "Anne Arundel",
+      "city": null,
+      "employees": 45,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-10-26",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Goetze’s Candy Co. Inc.",
+      "county": "Baltimore City",
+      "city": "Baltimore",
+      "employees": 46,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-24",
+      "layoffType": "Layoff Temporary",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Sealy Mattress Manufacturing Company",
+      "county": "Randolph County",
+      "city": "Trinity",
+      "employees": 114,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Toter, LLC",
+      "county": "Iredell County",
+      "city": "Statesville",
+      "employees": 15,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-22",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Toter, LLC",
+      "county": "Iredell County",
+      "city": "Statesville",
+      "employees": 81,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-22",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "DCS Corporation",
+      "county": null,
+      "city": "Fort Belvoir",
+      "employees": 65,
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-15",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Foster",
+      "county": "Pitt County",
+      "city": "Greenville",
+      "employees": 12,
+      "noticeDate": "2026-10-21",
+      "effectiveDate": "2027-03-05",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Foster",
+      "county": "Forsyth County",
+      "city": "Winston Salem",
+      "employees": 169,
+      "noticeDate": "2026-10-21",
+      "effectiveDate": "2027-03-05",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Atlantic Tractor",
+      "county": "Anne Arundel",
+      "city": "Westminster",
+      "employees": 9,
+      "noticeDate": "2026-10-19",
+      "effectiveDate": "2026-11-30",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Dreyer’s Grand Ice Cream",
+      "county": "Howard County",
+      "city": "Laurel",
+      "employees": 803,
+      "noticeDate": "2026-10-19",
+      "effectiveDate": "2026-12-20",
+      "layoffType": "Layoff Temporary",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "FTGU, LLC",
+      "county": "Catawba County",
+      "city": "Conover",
+      "employees": 93,
+      "noticeDate": "2026-10-19",
+      "effectiveDate": "2027-04-19",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Peraton",
+      "county": "Anne Arundel",
+      "city": "Fort Mead",
+      "employees": 72,
+      "noticeDate": "2026-10-16",
+      "effectiveDate": "2026-12-14",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Peraton",
+      "county": "Anne Arundel",
+      "city": "Fort Mead",
+      "employees": 26,
+      "noticeDate": "2026-10-16",
+      "effectiveDate": "2027-01-05",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Pella Corporation",
+      "county": "Rockingham County",
+      "city": "Reidsville",
+      "employees": 133,
+      "noticeDate": "2026-10-15",
+      "effectiveDate": "2027-01-31",
+      "layoffType": "Closure",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
+      "company": "Wells Fargo",
+      "county": "Polk",
+      "city": "West Des Moines",
+      "employees": 2,
+      "noticeDate": "2026-10-13",
+      "effectiveDate": "2026-12-12",
+      "layoffType": "Amendment - Additional Employees",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Milestone Technologies",
+      "county": "Linn",
+      "city": "Cedar Rapids",
+      "employees": 20,
+      "noticeDate": "2026-10-13",
+      "effectiveDate": "2026-12-13",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Milestone Technologies",
+      "county": "Polk",
+      "city": "Altoona",
+      "employees": 99,
+      "noticeDate": "2026-10-13",
+      "effectiveDate": "2026-12-13",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Cambridge Investment Research",
+      "county": "Jefferson",
+      "city": "Fairfield",
+      "employees": 33,
+      "noticeDate": "2026-10-12",
+      "effectiveDate": "2026-11-11",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Winnebago Industries",
+      "county": "Winnebago",
+      "city": "Forest City",
+      "employees": 51,
+      "noticeDate": "2026-10-09",
+      "effectiveDate": "2026-11-09",
+      "layoffType": "Mass Layoff",
+      "state": "IA",
+      "stateName": "Iowa"
+    },
+    {
+      "company": "Provider Partners Management Services, LLC",
+      "county": "Howard County",
+      "city": null,
+      "employees": 39,
+      "noticeDate": "2026-10-07",
+      "effectiveDate": "2026-12-07",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "The Washington Post",
+      "county": null,
+      "city": "Springfield",
+      "employees": 118,
+      "noticeDate": "2026-10-07",
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Closure",
+      "state": "VA",
+      "stateName": "Virginia"
+    },
+    {
+      "company": "Cloudforce Group, Inc.",
+      "county": "Prince George’s County",
+      "city": null,
+      "employees": 33,
+      "noticeDate": "2026-10-06",
+      "effectiveDate": "2026-10-06",
+      "layoffType": "Mass Layoff - No Recall",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
       "company": "Kaiser Foundation Hospitals and Kaiser Foundation Health Plan, Inc.",
       "county": "Alameda County",
       "city": null,
@@ -1467,6 +2231,50 @@
       "stateName": "California"
     },
     {
+      "company": "American Woodmark Corporation",
+      "county": null,
+      "city": "Gas City",
+      "employees": 207,
+      "noticeDate": "2026-10-05",
+      "effectiveDate": "2026-12-05",
+      "layoffType": "Layoff",
+      "state": "IN",
+      "stateName": "Indiana"
+    },
+    {
+      "company": "True Food Kitchen",
+      "county": "Montgomery County",
+      "city": "Bethesda",
+      "employees": 41,
+      "noticeDate": "2026-10-05",
+      "effectiveDate": "2026-12-04",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "Cayuga Centers",
+      "county": "Baltimore City",
+      "city": null,
+      "employees": 14,
+      "noticeDate": "2026-10-05",
+      "effectiveDate": "2027-01-04",
+      "layoffType": "Closure",
+      "state": "MD",
+      "stateName": "Maryland"
+    },
+    {
+      "company": "James River Management Company, Inc.",
+      "county": null,
+      "city": "Richmond VA",
+      "employees": 4,
+      "noticeDate": "2026-10-05",
+      "effectiveDate": "2026-11-30",
+      "layoffType": "Layoff Permanent",
+      "state": "NC",
+      "stateName": "North Carolina"
+    },
+    {
       "company": "Blue Diamond Growers",
       "county": "Sacramento County",
       "city": null,
@@ -1525,7 +2333,7 @@
       "company": "Sumitomo Mitsui Banking Corporation",
       "county": null,
       "city": "Jersey City",
-      "employees": 75,
+      "employees": 76,
       "noticeDate": "2026-10-01",
       "effectiveDate": "2026-10-01",
       "layoffType": null,
@@ -1577,6 +2385,50 @@
       "stateName": "New Jersey"
     },
     {
+      "company": "Mars Information Services",
+      "county": null,
+      "city": "Newark",
+      "employees": 55,
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2027-01-31",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Teva Pharmaceuticals USA, Inc",
+      "county": null,
+      "city": "Fairfield",
+      "employees": 61,
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2027-02-01",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Conduent State & Local Solutions, Inc",
+      "county": null,
+      "city": "Newark",
+      "employees": 113,
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2027-01-21",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
+      "company": "Comcast",
+      "county": null,
+      "city": "Atlantic, Burlington, Camden, Cumberland, Gloucester, Mercer, Monmouth, Ocean, and Union counties",
+      "employees": 119,
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2027-01-27",
+      "layoffType": null,
+      "state": "NJ",
+      "stateName": "New Jersey"
+    },
+    {
       "company": "Aramark Campus, LLC",
       "county": "Baltimore County",
       "city": "Halethorpe",
@@ -1586,17 +2438,6 @@
       "layoffType": "Mass Layoff - No Recall",
       "state": "MD",
       "stateName": "Maryland"
-    },
-    {
-      "company": "James River Insurance",
-      "county": null,
-      "city": "Richmond",
-      "employees": 19,
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-11-30",
-      "layoffType": "Layoff",
-      "state": "VA",
-      "stateName": "Virginia"
     },
     {
       "company": "DLVR (A Corp)",
@@ -2116,17 +2957,6 @@
       "stateName": "Virginia"
     },
     {
-      "company": "Leidos",
-      "county": null,
-      "city": "Ashburn",
-      "employees": 84,
-      "noticeDate": "2026-09-28",
-      "effectiveDate": "2026-11-23",
-      "layoffType": "Layoff",
-      "state": "VA",
-      "stateName": "Virginia"
-    },
-    {
       "company": "Randstad Inhouse Services, LLC (Dreyer's)",
       "county": "Kern County",
       "city": null,
@@ -2609,17 +3439,6 @@
       "layoffType": "Layoff Permanent",
       "state": "NC",
       "stateName": "North Carolina"
-    },
-    {
-      "company": "Owens &amp; Minor (Avid Medical LLC)",
-      "county": null,
-      "city": "Toano",
-      "employees": 419,
-      "noticeDate": "2026-09-16",
-      "effectiveDate": "2026-11-25",
-      "layoffType": "Closure",
-      "state": "VA",
-      "stateName": "Virginia"
     },
     {
       "company": "Full Steam Staffing (2121 Boeing Way)",
@@ -6728,7 +7547,7 @@
       "company": "Times Fiber Communications (TFC)",
       "county": null,
       "city": "Pittsylvania County",
-      "employees": 78,
+      "employees": 79,
       "noticeDate": "2026-06-29",
       "effectiveDate": "2026-08-31",
       "layoffType": "Closure",
@@ -6893,7 +7712,7 @@
       "company": "Vestis Services LLC",
       "county": null,
       "city": null,
-      "employees": 19,
+      "employees": 20,
       "noticeDate": "2026-06-15",
       "effectiveDate": "2026-08-14",
       "layoffType": "Layoff",
@@ -7146,7 +7965,7 @@
       "company": "AT&T",
       "county": null,
       "city": "Cumberland County",
-      "employees": 138,
+      "employees": 146,
       "noticeDate": "2026-06-01",
       "effectiveDate": "2026-09-15",
       "layoffType": null,
@@ -7159,7 +7978,7 @@
       "city": "Saddle Brook",
       "employees": 69,
       "noticeDate": "2026-06-01",
-      "effectiveDate": "2026-09-16",
+      "effectiveDate": "2026-10-06",
       "layoffType": null,
       "state": "NJ",
       "stateName": "New Jersey"
@@ -7245,7 +8064,7 @@
       "company": "General Dynamics Information Technology",
       "county": null,
       "city": "Arlington",
-      "employees": 102,
+      "employees": 107,
       "noticeDate": "2026-06-01",
       "effectiveDate": "2026-07-31",
       "layoffType": "Layoff",
@@ -7454,7 +8273,7 @@
       "company": "Hilex Poly Co. LLC",
       "county": null,
       "city": "Henrico",
-      "employees": 117,
+      "employees": 118,
       "noticeDate": "2026-05-11",
       "effectiveDate": "2026-07-14",
       "layoffType": "Closure",
@@ -7564,7 +8383,7 @@
       "company": "LumLiq2 LLC d/b/a Lumber Liquidators",
       "county": null,
       "city": "Henrico",
-      "employees": 64,
+      "employees": 66,
       "noticeDate": "2026-05-04",
       "effectiveDate": "2026-06-30",
       "layoffType": "Closure",
@@ -7894,7 +8713,7 @@
       "company": "Milestone Technologies Inc",
       "county": null,
       "city": "Henrico",
-      "employees": 50,
+      "employees": 51,
       "noticeDate": "2026-04-29",
       "effectiveDate": "2026-06-28",
       "layoffType": "Closure",
@@ -7907,7 +8726,7 @@
       "city": "Ringgold",
       "employees": 133,
       "noticeDate": "2026-04-29",
-      "effectiveDate": "2026-10-07",
+      "effectiveDate": "2026-12-07",
       "layoffType": "Closure",
       "state": "VA",
       "stateName": "Virginia"
@@ -8298,7 +9117,7 @@
       "stateName": "Indiana"
     },
     {
-      "company": "Hendall Inc.",
+      "company": "*RESCINDED* Hendall Inc.",
       "county": "Montgomery County",
       "city": null,
       "employees": 50,
@@ -8609,7 +9428,7 @@
       "company": "PCA (Packaging Corporation of America)",
       "county": null,
       "city": "Richmond",
-      "employees": 109,
+      "employees": 110,
       "noticeDate": "2026-03-31",
       "effectiveDate": "2026-06-01",
       "layoffType": "Closure",
@@ -9082,7 +9901,7 @@
       "company": "Saks &amp; Company LLC (Saks Fifth Avenue Store)",
       "county": null,
       "city": "McLean",
-      "employees": 70,
+      "employees": 71,
       "noticeDate": "2026-03-06",
       "effectiveDate": "2026-05-06",
       "layoffType": "Closure",
@@ -9836,6 +10655,17 @@
       "layoffType": "Closure",
       "state": "NC",
       "stateName": "North Carolina"
+    },
+    {
+      "company": "Liberty Dental Plan Corporation",
+      "county": null,
+      "city": "Staunton",
+      "employees": 1,
+      "noticeDate": "2026-02-05",
+      "effectiveDate": "2026-04-06",
+      "layoffType": "Layoff",
+      "state": "VA",
+      "stateName": "Virginia"
     },
     {
       "company": "Artisans Inc.",
@@ -10910,7 +11740,7 @@
       "city": "Asheville",
       "employees": 423,
       "noticeDate": "2026-01-08",
-      "effectiveDate": "2027-12-31",
+      "effectiveDate": "2028-03-31",
       "layoffType": "Closure",
       "state": "NC",
       "stateName": "North Carolina"
@@ -36535,17 +37365,6 @@
       "stateName": "Maryland"
     },
     {
-      "company": "Principal Life Insurance Company",
-      "county": "Polk",
-      "city": "Des Moines",
-      "employees": 30,
-      "noticeDate": "2021-10-19",
-      "effectiveDate": "2021-11-19",
-      "layoffType": "Amendment",
-      "state": "IA",
-      "stateName": "Iowa"
-    },
-    {
       "company": "Kellogg Company",
       "county": null,
       "city": "Cincinnati/Hamilton",
@@ -36566,28 +37385,6 @@
       "layoffType": null,
       "state": "GA",
       "stateName": "Georgia"
-    },
-    {
-      "company": "TPI Composites",
-      "county": "Jasper",
-      "city": "Newton",
-      "employees": 710,
-      "noticeDate": "2021-10-18",
-      "effectiveDate": "2021-12-31",
-      "layoffType": "Closing",
-      "state": "IA",
-      "stateName": "Iowa"
-    },
-    {
-      "company": "ABB Inc",
-      "county": "Des Moines",
-      "city": "West Burlington",
-      "employees": 247,
-      "noticeDate": "2021-10-18",
-      "effectiveDate": "2021-12-17",
-      "layoffType": "Amendment",
-      "state": "IA",
-      "stateName": "Iowa"
     },
     {
       "company": "Marriott Hotel Services, Inc. - Cleveland Marriott Downtown at Key Tower",
@@ -36634,17 +37431,6 @@
       "stateName": "Tennessee"
     },
     {
-      "company": "Sequel Youth Services of Forest Ridge Youth Services, LLC",
-      "county": "Emmet",
-      "city": "Estherville",
-      "employees": 59,
-      "noticeDate": "2021-10-12",
-      "effectiveDate": "2021-11-05",
-      "layoffType": "Closing",
-      "state": "IA",
-      "stateName": "Iowa"
-    },
-    {
       "company": "The Logistics Company",
       "county": null,
       "city": "Ft Eustis",
@@ -36654,17 +37440,6 @@
       "layoffType": "Layoff",
       "state": "VA",
       "stateName": "Virginia"
-    },
-    {
-      "company": "CHEP Services, LLC",
-      "county": "Linn",
-      "city": "Cedar Rapids",
-      "employees": 60,
-      "noticeDate": "2021-10-06",
-      "effectiveDate": "2021-12-05",
-      "layoffType": "Mass Layoff",
-      "state": "IA",
-      "stateName": "Iowa"
     },
     {
       "company": "Valero Services Inc.",
@@ -124271,6 +125046,105 @@
       "stateName": "Maryland"
     },
     {
+      "company": "ITG Cigars, Inc",
+      "county": "Schuylkill",
+      "city": "McAdoo",
+      "employees": 53,
+      "noticeDate": null,
+      "effectiveDate": "2027-02-01",
+      "layoffType": "Closure",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "J. L. Clark LLC",
+      "county": "Lancaster",
+      "city": "Lancaster",
+      "employees": 34,
+      "noticeDate": null,
+      "effectiveDate": "2027-01-18",
+      "layoffType": "Closure",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Comcast Technology Center",
+      "county": "Philadelphia",
+      "city": "Philadelphia",
+      "employees": 634,
+      "noticeDate": null,
+      "effectiveDate": null,
+      "layoffType": "Layoff",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Family Endeavors, Inc",
+      "county": "Various",
+      "city": null,
+      "employees": 15,
+      "noticeDate": null,
+      "effectiveDate": "2026-12-31",
+      "layoffType": "Layoff",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Kenco Logistic Services, LLC",
+      "county": "Lebanon",
+      "city": "Myerstown",
+      "employees": 81,
+      "noticeDate": null,
+      "effectiveDate": null,
+      "layoffType": "Layoff",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Starbucks",
+      "county": "Philadelphia",
+      "city": "Philadelphia",
+      "employees": 18,
+      "noticeDate": null,
+      "effectiveDate": "2026-12-06",
+      "layoffType": "Closure",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Powered by FTGU, LLC",
+      "county": "Lancaster",
+      "city": "Lititz",
+      "employees": 67,
+      "noticeDate": null,
+      "effectiveDate": "2026-12-14",
+      "layoffType": "Closure",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Republic Amusements",
+      "county": "Cumberland",
+      "city": "Camp Hill",
+      "employees": 48,
+      "noticeDate": null,
+      "effectiveDate": "2026-12-20",
+      "layoffType": "Layoff",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
+      "company": "Ask Foods, LLC",
+      "county": "Lebanon",
+      "city": "Palmyra",
+      "employees": 96,
+      "noticeDate": null,
+      "effectiveDate": "2026-12-01",
+      "layoffType": "Closure",
+      "state": "PA",
+      "stateName": "Pennsylvania"
+    },
+    {
       "company": "Kenco Logistic Services, LLC",
       "county": "Northampton",
       "city": "Northampton",
@@ -127143,11 +128017,11 @@
     }
   ],
   "summary": {
-    "total": 12683,
-    "totalEmployees": 1375936,
+    "total": 12762,
+    "totalEmployees": 1382692,
     "dateRange": {
       "earliest": "2016-01-01",
-      "latest": "2026-10-05"
+      "latest": "2026-12-03"
     },
     "byState": [
       {
@@ -127163,11 +128037,11 @@
       {
         "state": "NJ",
         "stateName": "New Jersey",
-        "notices": 1056,
-        "employees": 187468,
+        "notices": 1070,
+        "employees": 189396,
         "dateRange": {
           "earliest": "2016-01-01",
-          "latest": "2026-10-01"
+          "latest": "2026-12-01"
         }
       },
       {
@@ -127193,31 +128067,31 @@
       {
         "state": "VA",
         "stateName": "Virginia",
-        "notices": 780,
-        "employees": 91358,
+        "notices": 789,
+        "employees": 92206,
         "dateRange": {
           "earliest": "2016-01-04",
-          "latest": "2026-10-02"
+          "latest": "2026-12-02"
         }
       },
       {
         "state": "MD",
         "stateName": "Maryland",
-        "notices": 1106,
-        "employees": 86895,
+        "notices": 1129,
+        "employees": 89203,
         "dateRange": {
           "earliest": "2016-01-05",
-          "latest": "2026-10-01"
+          "latest": "2026-12-03"
         }
       },
       {
         "state": "IN",
         "stateName": "Indiana",
-        "notices": 535,
-        "employees": 86101,
+        "notices": 539,
+        "employees": 86518,
         "dateRange": {
           "earliest": "2016-01-19",
-          "latest": "2026-09-30"
+          "latest": "2026-11-12"
         }
       },
       {
@@ -127253,8 +128127,8 @@
       {
         "state": "PA",
         "stateName": "Pennsylvania",
-        "notices": 261,
-        "employees": 50832,
+        "notices": 270,
+        "employees": 51878,
         "dateRange": {
           "earliest": null,
           "latest": null
@@ -127273,11 +128147,11 @@
       {
         "state": "IA",
         "stateName": "Iowa",
-        "notices": 571,
-        "employees": 26385,
+        "notices": 581,
+        "employees": 25843,
         "dateRange": {
-          "earliest": "2021-10-06",
-          "latest": "2026-09-30"
+          "earliest": "2022-01-26",
+          "latest": "2026-12-03"
         }
       },
       {
@@ -127303,11 +128177,11 @@
       {
         "state": "NC",
         "stateName": "North Carolina",
-        "notices": 62,
-        "employees": 6264,
+        "notices": 72,
+        "employees": 7015,
         "dateRange": {
           "earliest": "2026-01-07",
-          "latest": "2026-09-28"
+          "latest": "2026-12-01"
         }
       }
     ],
@@ -127659,8 +128533,8 @@
       },
       {
         "month": "2021-10",
-        "notices": 28,
-        "employees": 3178
+        "notices": 23,
+        "employees": 2072
       },
       {
         "month": "2021-11",
@@ -127919,28 +128793,28 @@
       },
       {
         "month": "2026-02",
-        "notices": 76,
-        "employees": 5578
+        "notices": 77,
+        "employees": 5579
       },
       {
         "month": "2026-03",
         "notices": 66,
-        "employees": 5221
+        "employees": 5223
       },
       {
         "month": "2026-04",
         "notices": 72,
-        "employees": 6072
+        "employees": 6073
       },
       {
         "month": "2026-05",
         "notices": 48,
-        "employees": 4655
+        "employees": 4658
       },
       {
         "month": "2026-06",
         "notices": 58,
-        "employees": 5080
+        "employees": 5095
       },
       {
         "month": "2026-07",
@@ -127954,30 +128828,40 @@
       },
       {
         "month": "2026-09",
-        "notices": 164,
-        "employees": 10940
+        "notices": 162,
+        "employees": 10437
       },
       {
         "month": "2026-10",
-        "notices": 18,
-        "employees": 1040
+        "notices": 60,
+        "employees": 4635
+      },
+      {
+        "month": "2026-11",
+        "notices": 27,
+        "employees": 3056
+      },
+      {
+        "month": "2026-12",
+        "notices": 7,
+        "employees": 646
       }
     ],
     "byType": [
       {
         "type": "Unknown",
-        "notices": 4022,
-        "employees": 521768
+        "notices": 4036,
+        "employees": 523696
       },
       {
         "type": "Closure",
-        "notices": 1493,
-        "employees": 163614
+        "notices": 1521,
+        "employees": 165551
       },
       {
         "type": "Layoff",
-        "notices": 732,
-        "employees": 112842
+        "notices": 743,
+        "employees": 114256
       },
       {
         "type": "Restaurant",
@@ -127991,8 +128875,8 @@
       },
       {
         "type": "Closing",
-        "notices": 289,
-        "employees": 30120
+        "notices": 288,
+        "employees": 29382
       },
       {
         "type": "WR",
@@ -128006,8 +128890,8 @@
       },
       {
         "type": "Layoff Permanent",
-        "notices": 299,
-        "employees": 19541
+        "notices": 301,
+        "employees": 19605
       },
       {
         "type": "Contract Cancellation",
@@ -128016,18 +128900,18 @@
       },
       {
         "type": "Mass Layoff - No Recall",
-        "notices": 193,
-        "employees": 14184
+        "notices": 201,
+        "employees": 14711
+      },
+      {
+        "type": "Mass Layoff",
+        "notices": 270,
+        "employees": 13243
       },
       {
         "type": "Slack Work",
         "notices": 124,
         "employees": 12996
-      },
-      {
-        "type": "Mass Layoff",
-        "notices": 259,
-        "employees": 12874
       },
       {
         "type": "Other",
@@ -128055,6 +128939,11 @@
         "employees": 8969
       },
       {
+        "type": "Layoff Temporary",
+        "notices": 53,
+        "employees": 6646
+      },
+      {
         "type": "Retail",
         "notices": 60,
         "employees": 6183
@@ -128063,11 +128952,6 @@
         "type": "Convention Center",
         "notices": 4,
         "employees": 5474
-      },
-      {
-        "type": "Layoff Temporary",
-        "notices": 50,
-        "employees": 5440
       },
       {
         "type": "Transportation",
@@ -128255,6 +129139,11 @@
         "employees": 1301
       },
       {
+        "type": "Amendment - Additional Employees",
+        "notices": 57,
+        "employees": 1228
+      },
+      {
         "type": "Community Center",
         "notices": 2,
         "employees": 1205
@@ -128283,11 +129172,6 @@
         "type": "Food services",
         "notices": 17,
         "employees": 1123
-      },
-      {
-        "type": "Amendment - Additional Employees",
-        "notices": 54,
-        "employees": 1116
       },
       {
         "type": "Restaurants",
@@ -128360,11 +129244,6 @@
         "employees": 844
       },
       {
-        "type": "Amendment",
-        "notices": 60,
-        "employees": 808
-      },
-      {
         "type": "Temporary Closing",
         "notices": 2,
         "employees": 806
@@ -128378,6 +129257,11 @@
         "type": "Childhood Center",
         "notices": 1,
         "employees": 762
+      },
+      {
+        "type": "Mass Layoff- No Recall",
+        "notices": 9,
+        "employees": 735
       },
       {
         "type": "Newspaper print and distribution",
@@ -128452,11 +129336,6 @@
       {
         "type": "Data Processing, Hosting & Related Services",
         "notices": 1,
-        "employees": 641
-      },
-      {
-        "type": "Mass Layoff- No Recall",
-        "notices": 8,
         "employees": 641
       },
       {
@@ -128548,6 +129427,11 @@
         "type": "Manufacturer",
         "notices": 6,
         "employees": 553
+      },
+      {
+        "type": "Amendment",
+        "notices": 58,
+        "employees": 531
       },
       {
         "type": "Cabin cleaning services",
@@ -130323,6 +131207,11 @@
         "type": "Rehabilitation and Skilled Nursing Care",
         "notices": 1,
         "employees": 121
+      },
+      {
+        "type": "Mass Layoff - Note: Providing services at 12 locations in Maryland",
+        "notices": 1,
+        "employees": 120
       },
       {
         "type": "Physicians office",
@@ -134769,8 +135658,8 @@
     ]
   },
   "meta": {
-    "generatedAt": "2026-10-07T13:32:55.137Z",
-    "asOf": "2026-10-05",
+    "generatedAt": "2026-12-07T17:56:42.727Z",
+    "asOf": "2026-12-03",
     "source": {
       "name": "Multi-state WARN Act notice registry",
       "publisher": "U.S. state workforce agencies (aggregated by FutureGrid)",

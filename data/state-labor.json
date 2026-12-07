@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-07T13:32:58.672Z",
-  "asOf": "2026-08",
+  "generatedAt": "2026-12-07T17:56:44.746Z",
+  "asOf": "2026-10",
   "source": {
     "name": "BLS Local Area Unemployment Statistics",
     "publisher": "U.S. Bureau of Labor Statistics",
@@ -13,14 +13,14 @@
     "scoreFormula": "round(0.70 * WARN employees per 10k labor force percentile + 0.30 * unemployment YoY delta percentile)",
     "rankingNote": "Ranks only states whose WARN coverage sourceStatus is live/current machine-readable, whose latest LAUS labor force is available, and whose WARN notice/provenance dates overlap the current 12-month WARN window. Effective dates are not used as notice-date provenance. Manual-only, unavailable, undated, and stale historical WARN feeds remain in metadata but are not ranked. Higher WARN rates and higher unemployment-rate YoY deltas increase pressure score; null YoY deltas score as 0 for that component. This is a descriptive pressure/association ranking; it does not establish causality between WARN notices and broader labor-market indicators.",
     "warnWindowEndBasis": "laus-latest-month",
-    "warnWindowNote": "The 12-month WARN window ends at the latest LAUS month end (2026-08-31); later WARN notices, if any, are excluded until LAUS context catches up."
+    "warnWindowNote": "The 12-month WARN window ends at the latest LAUS month end (2026-10-31); later WARN notices, if any, are excluded until LAUS context catches up."
   },
   "summary": {
-    "latestMonth": "2026-08",
-    "rankedStates": 7,
+    "latestMonth": "2026-10",
+    "rankedStates": 6,
     "totalJurisdictions": 51,
-    "warnWindowStart": "2025-09-01",
-    "warnWindowEnd": "2026-08-31",
+    "warnWindowStart": "2025-11-01",
+    "warnWindowEnd": "2026-10-31",
     "highestPressureState": "MD"
   },
   "states": [
@@ -29,11 +29,11 @@
       "stateName": "Alabama",
       "fips": "01",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.4,
-        "unemployed": 80567,
-        "employment": 2282055,
-        "laborForce": 2362622
+        "date": "2026-10",
+        "unemploymentRate": 3.5,
+        "unemployed": 83212,
+        "employment": 2283253,
+        "laborForce": 2366465
       },
       "unemploymentRateYoYDelta": 0.6,
       "warnCoverageStatus": "manual-only",
@@ -193,6 +193,14 @@
           {
             "date": "2026-08",
             "value": 3.4
+          },
+          {
+            "date": "2026-09",
+            "value": 3.5
+          },
+          {
+            "date": "2026-10",
+            "value": 3.5
           }
         ],
         "unemployed": [
@@ -318,7 +326,15 @@
           },
           {
             "date": "2026-08",
-            "value": 80567
+            "value": 80550
+          },
+          {
+            "date": "2026-09",
+            "value": 82057
+          },
+          {
+            "date": "2026-10",
+            "value": 83212
           }
         ],
         "employment": [
@@ -444,7 +460,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2282055
+            "value": 2282017
+          },
+          {
+            "date": "2026-09",
+            "value": 2279882
+          },
+          {
+            "date": "2026-10",
+            "value": 2283253
           }
         ],
         "laborForce": [
@@ -570,22 +594,18 @@
           },
           {
             "date": "2026-08",
-            "value": 2362622
+            "value": 2362567
+          },
+          {
+            "date": "2026-09",
+            "value": 2361939
+          },
+          {
+            "date": "2026-10",
+            "value": 2366465
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -645,6 +665,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -654,13 +686,13 @@
       "stateName": "Alaska",
       "fips": "02",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 4.3,
-        "unemployed": 15695,
-        "employment": 350564,
-        "laborForce": 366259
+        "unemployed": 15652,
+        "employment": 349292,
+        "laborForce": 364944
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": -0.2,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -818,6 +850,14 @@
           {
             "date": "2026-08",
             "value": 4.3
+          },
+          {
+            "date": "2026-09",
+            "value": 4.3
+          },
+          {
+            "date": "2026-10",
+            "value": 4.3
           }
         ],
         "unemployed": [
@@ -943,7 +983,15 @@
           },
           {
             "date": "2026-08",
-            "value": 15695
+            "value": 15687
+          },
+          {
+            "date": "2026-09",
+            "value": 15745
+          },
+          {
+            "date": "2026-10",
+            "value": 15652
           }
         ],
         "employment": [
@@ -1069,7 +1117,15 @@
           },
           {
             "date": "2026-08",
-            "value": 350564
+            "value": 350544
+          },
+          {
+            "date": "2026-09",
+            "value": 349478
+          },
+          {
+            "date": "2026-10",
+            "value": 349292
           }
         ],
         "laborForce": [
@@ -1195,22 +1251,18 @@
           },
           {
             "date": "2026-08",
-            "value": 366259
+            "value": 366231
+          },
+          {
+            "date": "2026-09",
+            "value": 365223
+          },
+          {
+            "date": "2026-10",
+            "value": 364944
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -1270,6 +1322,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -1279,13 +1343,13 @@
       "stateName": "Arizona",
       "fips": "04",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 4.9,
-        "unemployed": 182254,
-        "employment": 3519568,
-        "laborForce": 3701822
+        "unemployed": 180458,
+        "employment": 3507509,
+        "laborForce": 3687967
       },
-      "unemploymentRateYoYDelta": 0.5,
+      "unemploymentRateYoYDelta": 1.4,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -1443,6 +1507,14 @@
           {
             "date": "2026-08",
             "value": 4.9
+          },
+          {
+            "date": "2026-09",
+            "value": 4.9
+          },
+          {
+            "date": "2026-10",
+            "value": 4.9
           }
         ],
         "unemployed": [
@@ -1568,7 +1640,15 @@
           },
           {
             "date": "2026-08",
-            "value": 182254
+            "value": 182317
+          },
+          {
+            "date": "2026-09",
+            "value": 179194
+          },
+          {
+            "date": "2026-10",
+            "value": 180458
           }
         ],
         "employment": [
@@ -1694,7 +1774,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3519568
+            "value": 3519622
+          },
+          {
+            "date": "2026-09",
+            "value": 3512008
+          },
+          {
+            "date": "2026-10",
+            "value": 3507509
           }
         ],
         "laborForce": [
@@ -1820,22 +1908,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3701822
+            "value": 3701939
+          },
+          {
+            "date": "2026-09",
+            "value": 3691202
+          },
+          {
+            "date": "2026-10",
+            "value": 3687967
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -1895,6 +1979,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -1904,13 +2000,13 @@
       "stateName": "Arkansas",
       "fips": "05",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.9,
-        "unemployed": 56924,
-        "employment": 1401154,
-        "laborForce": 1458078
+        "date": "2026-10",
+        "unemploymentRate": 3.8,
+        "unemployed": 56089,
+        "employment": 1406676,
+        "laborForce": 1462765
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.4,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -2068,6 +2164,14 @@
           {
             "date": "2026-08",
             "value": 3.9
+          },
+          {
+            "date": "2026-09",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10",
+            "value": 3.8
           }
         ],
         "unemployed": [
@@ -2193,7 +2297,15 @@
           },
           {
             "date": "2026-08",
-            "value": 56924
+            "value": 56928
+          },
+          {
+            "date": "2026-09",
+            "value": 56199
+          },
+          {
+            "date": "2026-10",
+            "value": 56089
           }
         ],
         "employment": [
@@ -2319,7 +2431,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1401154
+            "value": 1401094
+          },
+          {
+            "date": "2026-09",
+            "value": 1402979
+          },
+          {
+            "date": "2026-10",
+            "value": 1406676
           }
         ],
         "laborForce": [
@@ -2445,22 +2565,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1458078
+            "value": 1458022
+          },
+          {
+            "date": "2026-09",
+            "value": 1459178
+          },
+          {
+            "date": "2026-10",
+            "value": 1462765
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -2520,6 +2636,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -2529,13 +2657,13 @@
       "stateName": "California",
       "fips": "06",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 5.1,
-        "unemployed": 992773,
-        "employment": 18506343,
-        "laborForce": 19499116
+        "date": "2026-10",
+        "unemploymentRate": 5,
+        "unemployed": 980428,
+        "employment": 18502923,
+        "laborForce": 19483351
       },
-      "unemploymentRateYoYDelta": -0.4,
+      "unemploymentRateYoYDelta": -0.1,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -2546,31 +2674,31 @@
           "earliest": "2026-06-26",
           "latest": "2026-10-05"
         },
-        "buildStatus": "ok",
-        "dataFreshness": null,
-        "preservedGeneratedAt": null,
+        "buildStatus": "preserved",
+        "dataFreshness": "preserved",
+        "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
         "preservationReason": null,
         "adapter": "fetchCA",
         "name": "California WARN Act Notices",
         "publisher": "California Employment Development Department (EDD)",
         "url": "https://edd.ca.gov/en/jobs_and_training/layoff_services_warn/",
         "notes": "Machine-readable public source is fetched by this pipeline.",
-        "error": null
+        "error": "All CA WARN xlsx URLs failed"
       },
-      "coverageUnavailable": false,
-      "rankEligible": true,
-      "rankStatus": "ranked",
-      "rankIneligibleReason": null,
-      "rank": 7,
-      "pressureScore": 8,
-      "pressureLevel": "Low",
+      "coverageUnavailable": true,
+      "rankEligible": false,
+      "rankStatus": "not-ranked",
+      "rankIneligibleReason": "WARN source refresh was preserved from last-known-good data and is not eligible for current pressure ranking",
+      "rank": null,
+      "pressureScore": null,
+      "pressureLevel": "Not ranked",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 0,
-        "unemploymentRateYoYDelta": 25
+        "warnEmployeesPer10kLaborForce": null,
+        "unemploymentRateYoYDelta": null
       },
-      "warnEmployees12m": 10029,
-      "warnNotices12m": 218,
-      "warnEmployeesPer10kLaborForce": 5.14,
+      "warnEmployees12m": null,
+      "warnNotices12m": null,
+      "warnEmployeesPer10kLaborForce": null,
       "series": {
         "unemploymentRate": [
           {
@@ -2696,6 +2824,14 @@
           {
             "date": "2026-08",
             "value": 5.1
+          },
+          {
+            "date": "2026-09",
+            "value": 5.1
+          },
+          {
+            "date": "2026-10",
+            "value": 5
           }
         ],
         "unemployed": [
@@ -2821,7 +2957,15 @@
           },
           {
             "date": "2026-08",
-            "value": 992773
+            "value": 992958
+          },
+          {
+            "date": "2026-09",
+            "value": 987945
+          },
+          {
+            "date": "2026-10",
+            "value": 980428
           }
         ],
         "employment": [
@@ -2947,7 +3091,15 @@
           },
           {
             "date": "2026-08",
-            "value": 18506343
+            "value": 18505965
+          },
+          {
+            "date": "2026-09",
+            "value": 18490615
+          },
+          {
+            "date": "2026-10",
+            "value": 18502923
           }
         ],
         "laborForce": [
@@ -3073,22 +3225,18 @@
           },
           {
             "date": "2026-08",
-            "value": 19499116
+            "value": 19498923
+          },
+          {
+            "date": "2026-09",
+            "value": 19478560
+          },
+          {
+            "date": "2026-10",
+            "value": 19483351
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -3148,6 +3296,18 @@
             "notices": 130,
             "employees": 5168,
             "employeesPer10kLaborForce": 2.65
+          },
+          {
+            "date": "2026-09",
+            "notices": 125,
+            "employees": 6620,
+            "employeesPer10kLaborForce": 3.4
+          },
+          {
+            "date": "2026-10",
+            "notices": 9,
+            "employees": 236,
+            "employeesPer10kLaborForce": 0.12
           }
         ]
       }
@@ -3157,13 +3317,13 @@
       "stateName": "Colorado",
       "fips": "08",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4,
-        "unemployed": 128175,
-        "employment": 3054175,
-        "laborForce": 3182350
+        "date": "2026-10",
+        "unemploymentRate": 4.4,
+        "unemployed": 139227,
+        "employment": 3044459,
+        "laborForce": 3183686
       },
-      "unemploymentRateYoYDelta": 0.1,
+      "unemploymentRateYoYDelta": 0.6,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -3321,6 +3481,14 @@
           {
             "date": "2026-08",
             "value": 4
+          },
+          {
+            "date": "2026-09",
+            "value": 4.1
+          },
+          {
+            "date": "2026-10",
+            "value": 4.4
           }
         ],
         "unemployed": [
@@ -3446,7 +3614,15 @@
           },
           {
             "date": "2026-08",
-            "value": 128175
+            "value": 128151
+          },
+          {
+            "date": "2026-09",
+            "value": 131931
+          },
+          {
+            "date": "2026-10",
+            "value": 139227
           }
         ],
         "employment": [
@@ -3572,7 +3748,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3054175
+            "value": 3054230
+          },
+          {
+            "date": "2026-09",
+            "value": 3047421
+          },
+          {
+            "date": "2026-10",
+            "value": 3044459
           }
         ],
         "laborForce": [
@@ -3698,22 +3882,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3182350
+            "value": 3182381
+          },
+          {
+            "date": "2026-09",
+            "value": 3179352
+          },
+          {
+            "date": "2026-10",
+            "value": 3183686
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -3773,6 +3953,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -3782,13 +3974,13 @@
       "stateName": "Connecticut",
       "fips": "09",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 5.1,
-        "unemployed": 96369,
-        "employment": 1782456,
-        "laborForce": 1878825
+        "unemployed": 97209,
+        "employment": 1794024,
+        "laborForce": 1891233
       },
-      "unemploymentRateYoYDelta": 1,
+      "unemploymentRateYoYDelta": 1.8,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -3946,6 +4138,14 @@
           {
             "date": "2026-08",
             "value": 5.1
+          },
+          {
+            "date": "2026-09",
+            "value": 5.1
+          },
+          {
+            "date": "2026-10",
+            "value": 5.1
           }
         ],
         "unemployed": [
@@ -4071,7 +4271,15 @@
           },
           {
             "date": "2026-08",
-            "value": 96369
+            "value": 96379
+          },
+          {
+            "date": "2026-09",
+            "value": 96856
+          },
+          {
+            "date": "2026-10",
+            "value": 97209
           }
         ],
         "employment": [
@@ -4197,7 +4405,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1782456
+            "value": 1782459
+          },
+          {
+            "date": "2026-09",
+            "value": 1785433
+          },
+          {
+            "date": "2026-10",
+            "value": 1794024
           }
         ],
         "laborForce": [
@@ -4323,22 +4539,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1878825
+            "value": 1878838
+          },
+          {
+            "date": "2026-09",
+            "value": 1882289
+          },
+          {
+            "date": "2026-10",
+            "value": 1891233
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -4398,6 +4610,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -4407,13 +4631,13 @@
       "stateName": "Delaware",
       "fips": "10",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.7,
-        "unemployed": 23593,
-        "employment": 481714,
-        "laborForce": 505307
+        "date": "2026-10",
+        "unemploymentRate": 4.6,
+        "unemployed": 23366,
+        "employment": 481915,
+        "laborForce": 505281
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.7,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -4571,6 +4795,14 @@
           {
             "date": "2026-08",
             "value": 4.7
+          },
+          {
+            "date": "2026-09",
+            "value": 4.6
+          },
+          {
+            "date": "2026-10",
+            "value": 4.6
           }
         ],
         "unemployed": [
@@ -4696,7 +4928,15 @@
           },
           {
             "date": "2026-08",
-            "value": 23593
+            "value": 23597
+          },
+          {
+            "date": "2026-09",
+            "value": 23393
+          },
+          {
+            "date": "2026-10",
+            "value": 23366
           }
         ],
         "employment": [
@@ -4822,7 +5062,15 @@
           },
           {
             "date": "2026-08",
-            "value": 481714
+            "value": 481724
+          },
+          {
+            "date": "2026-09",
+            "value": 481374
+          },
+          {
+            "date": "2026-10",
+            "value": 481915
           }
         ],
         "laborForce": [
@@ -4948,22 +5196,18 @@
           },
           {
             "date": "2026-08",
-            "value": 505307
+            "value": 505321
+          },
+          {
+            "date": "2026-09",
+            "value": 504767
+          },
+          {
+            "date": "2026-10",
+            "value": 505281
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -5023,6 +5267,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -5032,13 +5288,13 @@
       "stateName": "District of Columbia",
       "fips": "11",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 5.7,
-        "unemployed": 23109,
-        "employment": 379289,
-        "laborForce": 402398
+        "date": "2026-10",
+        "unemploymentRate": 5.4,
+        "unemployed": 21816,
+        "employment": 382310,
+        "laborForce": 404126
       },
-      "unemploymentRateYoYDelta": -0.8,
+      "unemploymentRateYoYDelta": 0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -5196,6 +5452,14 @@
           {
             "date": "2026-08",
             "value": 5.7
+          },
+          {
+            "date": "2026-09",
+            "value": 5.6
+          },
+          {
+            "date": "2026-10",
+            "value": 5.4
           }
         ],
         "unemployed": [
@@ -5322,6 +5586,14 @@
           {
             "date": "2026-08",
             "value": 23109
+          },
+          {
+            "date": "2026-09",
+            "value": 22491
+          },
+          {
+            "date": "2026-10",
+            "value": 21816
           }
         ],
         "employment": [
@@ -5447,7 +5719,15 @@
           },
           {
             "date": "2026-08",
-            "value": 379289
+            "value": 379308
+          },
+          {
+            "date": "2026-09",
+            "value": 380371
+          },
+          {
+            "date": "2026-10",
+            "value": 382310
           }
         ],
         "laborForce": [
@@ -5573,22 +5853,18 @@
           },
           {
             "date": "2026-08",
-            "value": 402398
+            "value": 402417
+          },
+          {
+            "date": "2026-09",
+            "value": 402862
+          },
+          {
+            "date": "2026-10",
+            "value": 404126
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -5648,6 +5924,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -5657,13 +5945,13 @@
       "stateName": "Florida",
       "fips": "12",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.5,
-        "unemployed": 502411,
-        "employment": 10612619,
-        "laborForce": 11115030
+        "date": "2026-10",
+        "unemploymentRate": 4.3,
+        "unemployed": 477414,
+        "employment": 10643122,
+        "laborForce": 11120536
       },
-      "unemploymentRateYoYDelta": 0.5,
+      "unemploymentRateYoYDelta": 1.2,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -5821,6 +6109,14 @@
           {
             "date": "2026-08",
             "value": 4.5
+          },
+          {
+            "date": "2026-09",
+            "value": 4.4
+          },
+          {
+            "date": "2026-10",
+            "value": 4.3
           }
         ],
         "unemployed": [
@@ -5946,7 +6242,15 @@
           },
           {
             "date": "2026-08",
-            "value": 502411
+            "value": 502374
+          },
+          {
+            "date": "2026-09",
+            "value": 488834
+          },
+          {
+            "date": "2026-10",
+            "value": 477414
           }
         ],
         "employment": [
@@ -6072,7 +6376,15 @@
           },
           {
             "date": "2026-08",
-            "value": 10612619
+            "value": 10612291
+          },
+          {
+            "date": "2026-09",
+            "value": 10624789
+          },
+          {
+            "date": "2026-10",
+            "value": 10643122
           }
         ],
         "laborForce": [
@@ -6198,22 +6510,18 @@
           },
           {
             "date": "2026-08",
-            "value": 11115030
+            "value": 11114665
+          },
+          {
+            "date": "2026-09",
+            "value": 11113623
+          },
+          {
+            "date": "2026-10",
+            "value": 11120536
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -6273,6 +6581,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -6282,13 +6602,13 @@
       "stateName": "Georgia",
       "fips": "13",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.2,
-        "unemployed": 175497,
-        "employment": 5314822,
-        "laborForce": 5490319
+        "date": "2026-10",
+        "unemploymentRate": 3.3,
+        "unemployed": 184379,
+        "employment": 5337208,
+        "laborForce": 5521587
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 0.1,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -6449,6 +6769,14 @@
           {
             "date": "2026-08",
             "value": 3.2
+          },
+          {
+            "date": "2026-09",
+            "value": 3.2
+          },
+          {
+            "date": "2026-10",
+            "value": 3.3
           }
         ],
         "unemployed": [
@@ -6574,7 +6902,15 @@
           },
           {
             "date": "2026-08",
-            "value": 175497
+            "value": 175484
+          },
+          {
+            "date": "2026-09",
+            "value": 178867
+          },
+          {
+            "date": "2026-10",
+            "value": 184379
           }
         ],
         "employment": [
@@ -6700,7 +7036,15 @@
           },
           {
             "date": "2026-08",
-            "value": 5314822
+            "value": 5314852
+          },
+          {
+            "date": "2026-09",
+            "value": 5325166
+          },
+          {
+            "date": "2026-10",
+            "value": 5337208
           }
         ],
         "laborForce": [
@@ -6826,22 +7170,18 @@
           },
           {
             "date": "2026-08",
-            "value": 5490319
+            "value": 5490336
+          },
+          {
+            "date": "2026-09",
+            "value": 5504033
+          },
+          {
+            "date": "2026-10",
+            "value": 5521587
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -6901,6 +7241,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -6910,13 +7262,13 @@
       "stateName": "Hawaii",
       "fips": "15",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 2.7,
-        "unemployed": 18799,
-        "employment": 673939,
-        "laborForce": 692738
+        "date": "2026-10",
+        "unemploymentRate": 2.8,
+        "unemployed": 19665,
+        "employment": 677807,
+        "laborForce": 697472
       },
-      "unemploymentRateYoYDelta": 0.6,
+      "unemploymentRateYoYDelta": 0,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -7074,6 +7426,14 @@
           {
             "date": "2026-08",
             "value": 2.7
+          },
+          {
+            "date": "2026-09",
+            "value": 2.8
+          },
+          {
+            "date": "2026-10",
+            "value": 2.8
           }
         ],
         "unemployed": [
@@ -7199,7 +7559,15 @@
           },
           {
             "date": "2026-08",
-            "value": 18799
+            "value": 18785
+          },
+          {
+            "date": "2026-09",
+            "value": 19409
+          },
+          {
+            "date": "2026-10",
+            "value": 19665
           }
         ],
         "employment": [
@@ -7325,7 +7693,15 @@
           },
           {
             "date": "2026-08",
-            "value": 673939
+            "value": 673929
+          },
+          {
+            "date": "2026-09",
+            "value": 675444
+          },
+          {
+            "date": "2026-10",
+            "value": 677807
           }
         ],
         "laborForce": [
@@ -7451,22 +7827,18 @@
           },
           {
             "date": "2026-08",
-            "value": 692738
+            "value": 692714
+          },
+          {
+            "date": "2026-09",
+            "value": 694853
+          },
+          {
+            "date": "2026-10",
+            "value": 697472
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -7526,6 +7898,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -7535,13 +7919,13 @@
       "stateName": "Idaho",
       "fips": "16",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.6,
-        "unemployed": 36164,
-        "employment": 962214,
-        "laborForce": 998378
+        "date": "2026-10",
+        "unemploymentRate": 3.7,
+        "unemployed": 36782,
+        "employment": 961844,
+        "laborForce": 998626
       },
-      "unemploymentRateYoYDelta": 0,
+      "unemploymentRateYoYDelta": 0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -7699,6 +8083,14 @@
           {
             "date": "2026-08",
             "value": 3.6
+          },
+          {
+            "date": "2026-09",
+            "value": 3.6
+          },
+          {
+            "date": "2026-10",
+            "value": 3.7
           }
         ],
         "unemployed": [
@@ -7824,7 +8216,15 @@
           },
           {
             "date": "2026-08",
-            "value": 36164
+            "value": 36158
+          },
+          {
+            "date": "2026-09",
+            "value": 36232
+          },
+          {
+            "date": "2026-10",
+            "value": 36782
           }
         ],
         "employment": [
@@ -7950,7 +8350,15 @@
           },
           {
             "date": "2026-08",
-            "value": 962214
+            "value": 962172
+          },
+          {
+            "date": "2026-09",
+            "value": 961581
+          },
+          {
+            "date": "2026-10",
+            "value": 961844
           }
         ],
         "laborForce": [
@@ -8076,22 +8484,18 @@
           },
           {
             "date": "2026-08",
-            "value": 998378
+            "value": 998330
+          },
+          {
+            "date": "2026-09",
+            "value": 997813
+          },
+          {
+            "date": "2026-10",
+            "value": 998626
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -8151,6 +8555,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -8160,13 +8576,13 @@
       "stateName": "Illinois",
       "fips": "17",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.7,
-        "unemployed": 306781,
-        "employment": 6170228,
-        "laborForce": 6477009
+        "date": "2026-10",
+        "unemploymentRate": 4.5,
+        "unemployed": 289547,
+        "employment": 6185132,
+        "laborForce": 6474679
       },
-      "unemploymentRateYoYDelta": 0.4,
+      "unemploymentRateYoYDelta": -0.4,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -8324,6 +8740,14 @@
           {
             "date": "2026-08",
             "value": 4.7
+          },
+          {
+            "date": "2026-09",
+            "value": 4.6
+          },
+          {
+            "date": "2026-10",
+            "value": 4.5
           }
         ],
         "unemployed": [
@@ -8449,7 +8873,15 @@
           },
           {
             "date": "2026-08",
-            "value": 306781
+            "value": 306766
+          },
+          {
+            "date": "2026-09",
+            "value": 297698
+          },
+          {
+            "date": "2026-10",
+            "value": 289547
           }
         ],
         "employment": [
@@ -8575,7 +9007,15 @@
           },
           {
             "date": "2026-08",
-            "value": 6170228
+            "value": 6170160
+          },
+          {
+            "date": "2026-09",
+            "value": 6170275
+          },
+          {
+            "date": "2026-10",
+            "value": 6185132
           }
         ],
         "laborForce": [
@@ -8701,22 +9141,18 @@
           },
           {
             "date": "2026-08",
-            "value": 6477009
+            "value": 6476926
+          },
+          {
+            "date": "2026-09",
+            "value": 6467973
+          },
+          {
+            "date": "2026-10",
+            "value": 6474679
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -8776,6 +9212,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -8785,22 +9233,22 @@
       "stateName": "Indiana",
       "fips": "18",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.3,
-        "unemployed": 114475,
-        "employment": 3373544,
-        "laborForce": 3488019
+        "date": "2026-10",
+        "unemploymentRate": 3.4,
+        "unemployed": 119956,
+        "employment": 3381595,
+        "laborForce": 3501551
       },
-      "unemploymentRateYoYDelta": -0.4,
+      "unemploymentRateYoYDelta": -0.3,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "html",
         "recordsIncluded": true,
-        "notices": 535,
+        "notices": 539,
         "dateRange": {
           "earliest": "2016-01-19",
-          "latest": "2026-09-30"
+          "latest": "2026-11-12"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -8818,15 +9266,15 @@
       "rankStatus": "ranked",
       "rankIneligibleReason": null,
       "rank": 5,
-      "pressureScore": 31,
-      "pressureLevel": "Moderate",
+      "pressureScore": 14,
+      "pressureLevel": "Low",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 33.33,
-        "unemploymentRateYoYDelta": 25
+        "warnEmployeesPer10kLaborForce": 20,
+        "unemploymentRateYoYDelta": 0
       },
-      "warnEmployees12m": 5699,
+      "warnEmployees12m": 5490,
       "warnNotices12m": 36,
-      "warnEmployeesPer10kLaborForce": 16.34,
+      "warnEmployeesPer10kLaborForce": 15.68,
       "series": {
         "unemploymentRate": [
           {
@@ -8952,6 +9400,14 @@
           {
             "date": "2026-08",
             "value": 3.3
+          },
+          {
+            "date": "2026-09",
+            "value": 3.4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.4
           }
         ],
         "unemployed": [
@@ -9077,7 +9533,15 @@
           },
           {
             "date": "2026-08",
-            "value": 114475
+            "value": 114482
+          },
+          {
+            "date": "2026-09",
+            "value": 118020
+          },
+          {
+            "date": "2026-10",
+            "value": 119956
           }
         ],
         "employment": [
@@ -9203,7 +9667,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3373544
+            "value": 3373554
+          },
+          {
+            "date": "2026-09",
+            "value": 3373106
+          },
+          {
+            "date": "2026-10",
+            "value": 3381595
           }
         ],
         "laborForce": [
@@ -9329,22 +9801,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3488019
+            "value": 3488036
+          },
+          {
+            "date": "2026-09",
+            "value": 3491126
+          },
+          {
+            "date": "2026-10",
+            "value": 3501551
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 3,
-            "employees": 588,
-            "employeesPer10kLaborForce": 1.68
-          },
-          {
-            "date": "2025-10",
-            "notices": 2,
-            "employees": 222,
-            "employeesPer10kLaborForce": 0.64
-          },
           {
             "date": "2025-11",
             "notices": 2,
@@ -9404,6 +9872,18 @@
             "notices": 2,
             "employees": 223,
             "employeesPer10kLaborForce": 0.64
+          },
+          {
+            "date": "2026-09",
+            "notices": 2,
+            "employees": 283,
+            "employeesPer10kLaborForce": 0.81
+          },
+          {
+            "date": "2026-10",
+            "notices": 3,
+            "employees": 318,
+            "employeesPer10kLaborForce": 0.91
           }
         ]
       }
@@ -9413,22 +9893,22 @@
       "stateName": "Iowa",
       "fips": "19",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.2,
-        "unemployed": 54663,
-        "employment": 1669600,
-        "laborForce": 1724263
+        "date": "2026-10",
+        "unemploymentRate": 3.3,
+        "unemployed": 56414,
+        "employment": 1661245,
+        "laborForce": 1717659
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.5,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "xlsx",
         "recordsIncluded": true,
-        "notices": 571,
+        "notices": 581,
         "dateRange": {
-          "earliest": "2021-10-06",
-          "latest": "2026-09-30"
+          "earliest": "2022-01-26",
+          "latest": "2026-12-03"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -9445,16 +9925,16 @@
       "rankEligible": true,
       "rankStatus": "ranked",
       "rankIneligibleReason": null,
-      "rank": 4,
-      "pressureScore": 62,
+      "rank": 3,
+      "pressureScore": 57,
       "pressureLevel": "Elevated",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 66.67,
+        "warnEmployeesPer10kLaborForce": 60,
         "unemploymentRateYoYDelta": 50
       },
-      "warnEmployees12m": 4415,
-      "warnNotices12m": 130,
-      "warnEmployeesPer10kLaborForce": 25.61,
+      "warnEmployees12m": 4251,
+      "warnNotices12m": 123,
+      "warnEmployeesPer10kLaborForce": 24.75,
       "series": {
         "unemploymentRate": [
           {
@@ -9580,6 +10060,14 @@
           {
             "date": "2026-08",
             "value": 3.2
+          },
+          {
+            "date": "2026-09",
+            "value": 3.2
+          },
+          {
+            "date": "2026-10",
+            "value": 3.3
           }
         ],
         "unemployed": [
@@ -9705,7 +10193,15 @@
           },
           {
             "date": "2026-08",
-            "value": 54663
+            "value": 54668
+          },
+          {
+            "date": "2026-09",
+            "value": 55663
+          },
+          {
+            "date": "2026-10",
+            "value": 56414
           }
         ],
         "employment": [
@@ -9831,7 +10327,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1669600
+            "value": 1669642
+          },
+          {
+            "date": "2026-09",
+            "value": 1665221
+          },
+          {
+            "date": "2026-10",
+            "value": 1661245
           }
         ],
         "laborForce": [
@@ -9957,22 +10461,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1724263
+            "value": 1724310
+          },
+          {
+            "date": "2026-09",
+            "value": 1720884
+          },
+          {
+            "date": "2026-10",
+            "value": 1717659
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 12,
-            "employees": 260,
-            "employeesPer10kLaborForce": 1.49
-          },
-          {
-            "date": "2025-10",
-            "notices": 9,
-            "employees": 415,
-            "employeesPer10kLaborForce": 2.41
-          },
           {
             "date": "2025-11",
             "notices": 8,
@@ -10032,6 +10532,18 @@
             "notices": 10,
             "employees": 175,
             "employeesPer10kLaborForce": 1.01
+          },
+          {
+            "date": "2026-09",
+            "notices": 5,
+            "employees": 130,
+            "employeesPer10kLaborForce": 0.76
+          },
+          {
+            "date": "2026-10",
+            "notices": 9,
+            "employees": 381,
+            "employeesPer10kLaborForce": 2.22
           }
         ]
       }
@@ -10041,13 +10553,13 @@
       "stateName": "Kansas",
       "fips": "20",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.8,
-        "unemployed": 58912,
-        "employment": 1494369,
-        "laborForce": 1553281
+        "date": "2026-10",
+        "unemploymentRate": 3.9,
+        "unemployed": 60544,
+        "employment": 1487080,
+        "laborForce": 1547624
       },
-      "unemploymentRateYoYDelta": 0.1,
+      "unemploymentRateYoYDelta": 0.8,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -10205,6 +10717,14 @@
           {
             "date": "2026-08",
             "value": 3.8
+          },
+          {
+            "date": "2026-09",
+            "value": 3.8
+          },
+          {
+            "date": "2026-10",
+            "value": 3.9
           }
         ],
         "unemployed": [
@@ -10330,7 +10850,15 @@
           },
           {
             "date": "2026-08",
-            "value": 58912
+            "value": 58919
+          },
+          {
+            "date": "2026-09",
+            "value": 59623
+          },
+          {
+            "date": "2026-10",
+            "value": 60544
           }
         ],
         "employment": [
@@ -10456,7 +10984,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1494369
+            "value": 1494322
+          },
+          {
+            "date": "2026-09",
+            "value": 1490286
+          },
+          {
+            "date": "2026-10",
+            "value": 1487080
           }
         ],
         "laborForce": [
@@ -10582,22 +11118,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1553281
+            "value": 1553241
+          },
+          {
+            "date": "2026-09",
+            "value": 1549909
+          },
+          {
+            "date": "2026-10",
+            "value": 1547624
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -10657,6 +11189,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -10666,13 +11210,13 @@
       "stateName": "Kentucky",
       "fips": "21",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.7,
-        "unemployed": 99255,
-        "employment": 2010261,
-        "laborForce": 2109516
+        "date": "2026-10",
+        "unemploymentRate": 4.6,
+        "unemployed": 97552,
+        "employment": 2026303,
+        "laborForce": 2123855
       },
-      "unemploymentRateYoYDelta": 0.2,
+      "unemploymentRateYoYDelta": 0,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -10833,6 +11377,14 @@
           {
             "date": "2026-08",
             "value": 4.7
+          },
+          {
+            "date": "2026-09",
+            "value": 4.7
+          },
+          {
+            "date": "2026-10",
+            "value": 4.6
           }
         ],
         "unemployed": [
@@ -10958,7 +11510,15 @@
           },
           {
             "date": "2026-08",
-            "value": 99255
+            "value": 99274
+          },
+          {
+            "date": "2026-09",
+            "value": 99536
+          },
+          {
+            "date": "2026-10",
+            "value": 97552
           }
         ],
         "employment": [
@@ -11084,7 +11644,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2010261
+            "value": 2010233
+          },
+          {
+            "date": "2026-09",
+            "value": 2016958
+          },
+          {
+            "date": "2026-10",
+            "value": 2026303
           }
         ],
         "laborForce": [
@@ -11210,22 +11778,18 @@
           },
           {
             "date": "2026-08",
-            "value": 2109516
+            "value": 2109507
+          },
+          {
+            "date": "2026-09",
+            "value": 2116494
+          },
+          {
+            "date": "2026-10",
+            "value": 2123855
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -11285,6 +11849,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -11294,13 +11870,13 @@
       "stateName": "Louisiana",
       "fips": "22",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.2,
-        "unemployed": 88198,
-        "employment": 2019252,
-        "laborForce": 2107450
+        "date": "2026-10",
+        "unemploymentRate": 3.9,
+        "unemployed": 82674,
+        "employment": 2018590,
+        "laborForce": 2101264
       },
-      "unemploymentRateYoYDelta": 0,
+      "unemploymentRateYoYDelta": -0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -11458,6 +12034,14 @@
           {
             "date": "2026-08",
             "value": 4.2
+          },
+          {
+            "date": "2026-09",
+            "value": 4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.9
           }
         ],
         "unemployed": [
@@ -11583,7 +12167,15 @@
           },
           {
             "date": "2026-08",
-            "value": 88198
+            "value": 88196
+          },
+          {
+            "date": "2026-09",
+            "value": 84644
+          },
+          {
+            "date": "2026-10",
+            "value": 82674
           }
         ],
         "employment": [
@@ -11709,7 +12301,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2019252
+            "value": 2019335
+          },
+          {
+            "date": "2026-09",
+            "value": 2018388
+          },
+          {
+            "date": "2026-10",
+            "value": 2018590
           }
         ],
         "laborForce": [
@@ -11835,22 +12435,18 @@
           },
           {
             "date": "2026-08",
-            "value": 2107450
+            "value": 2107531
+          },
+          {
+            "date": "2026-09",
+            "value": 2103032
+          },
+          {
+            "date": "2026-10",
+            "value": 2101264
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -11910,6 +12506,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -11919,13 +12527,13 @@
       "stateName": "Maine",
       "fips": "23",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.2,
-        "unemployed": 22440,
-        "employment": 675001,
-        "laborForce": 697441
+        "date": "2026-10",
+        "unemploymentRate": 3.3,
+        "unemployed": 23298,
+        "employment": 673237,
+        "laborForce": 696535
       },
-      "unemploymentRateYoYDelta": -0.1,
+      "unemploymentRateYoYDelta": 0.5,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -12083,6 +12691,14 @@
           {
             "date": "2026-08",
             "value": 3.2
+          },
+          {
+            "date": "2026-09",
+            "value": 3.3
+          },
+          {
+            "date": "2026-10",
+            "value": 3.3
           }
         ],
         "unemployed": [
@@ -12208,7 +12824,15 @@
           },
           {
             "date": "2026-08",
-            "value": 22440
+            "value": 22441
+          },
+          {
+            "date": "2026-09",
+            "value": 23038
+          },
+          {
+            "date": "2026-10",
+            "value": 23298
           }
         ],
         "employment": [
@@ -12334,7 +12958,15 @@
           },
           {
             "date": "2026-08",
-            "value": 675001
+            "value": 674976
+          },
+          {
+            "date": "2026-09",
+            "value": 673657
+          },
+          {
+            "date": "2026-10",
+            "value": 673237
           }
         ],
         "laborForce": [
@@ -12460,22 +13092,18 @@
           },
           {
             "date": "2026-08",
-            "value": 697441
+            "value": 697417
+          },
+          {
+            "date": "2026-09",
+            "value": 696695
+          },
+          {
+            "date": "2026-10",
+            "value": 696535
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -12535,6 +13163,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -12544,22 +13184,22 @@
       "stateName": "Maryland",
       "fips": "24",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.1,
-        "unemployed": 129852,
-        "employment": 3069927,
-        "laborForce": 3199779
+        "date": "2026-10",
+        "unemploymentRate": 3.8,
+        "unemployed": 121203,
+        "employment": 3093017,
+        "laborForce": 3214220
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 1,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "html",
         "recordsIncluded": true,
-        "notices": 1106,
+        "notices": 1129,
         "dateRange": {
           "earliest": "2016-01-05",
-          "latest": "2026-10-01"
+          "latest": "2026-12-03"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -12577,15 +13217,15 @@
       "rankStatus": "ranked",
       "rankIneligibleReason": null,
       "rank": 1,
-      "pressureScore": 81,
+      "pressureScore": 86,
       "pressureLevel": "High",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 83.33,
-        "unemploymentRateYoYDelta": 75
+        "warnEmployeesPer10kLaborForce": 80,
+        "unemploymentRateYoYDelta": 100
       },
-      "warnEmployees12m": 9408,
-      "warnNotices12m": 150,
-      "warnEmployeesPer10kLaborForce": 29.4,
+      "warnEmployees12m": 10026,
+      "warnNotices12m": 146,
+      "warnEmployeesPer10kLaborForce": 31.19,
       "series": {
         "unemploymentRate": [
           {
@@ -12711,6 +13351,14 @@
           {
             "date": "2026-08",
             "value": 4.1
+          },
+          {
+            "date": "2026-09",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10",
+            "value": 3.8
           }
         ],
         "unemployed": [
@@ -12836,7 +13484,15 @@
           },
           {
             "date": "2026-08",
-            "value": 129852
+            "value": 129839
+          },
+          {
+            "date": "2026-09",
+            "value": 124625
+          },
+          {
+            "date": "2026-10",
+            "value": 121203
           }
         ],
         "employment": [
@@ -12962,7 +13618,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3069927
+            "value": 3069908
+          },
+          {
+            "date": "2026-09",
+            "value": 3076946
+          },
+          {
+            "date": "2026-10",
+            "value": 3093017
           }
         ],
         "laborForce": [
@@ -13088,22 +13752,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3199779
+            "value": 3199747
+          },
+          {
+            "date": "2026-09",
+            "value": 3201571
+          },
+          {
+            "date": "2026-10",
+            "value": 3214220
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 13,
-            "employees": 422,
-            "employeesPer10kLaborForce": 1.31
-          },
-          {
-            "date": "2025-10",
-            "notices": 11,
-            "employees": 648,
-            "employeesPer10kLaborForce": 2.03
-          },
           {
             "date": "2025-11",
             "notices": 18,
@@ -13163,6 +13823,18 @@
             "notices": 12,
             "employees": 872,
             "employeesPer10kLaborForce": 2.73
+          },
+          {
+            "date": "2026-09",
+            "notices": 6,
+            "employees": 259,
+            "employeesPer10kLaborForce": 0.81
+          },
+          {
+            "date": "2026-10",
+            "notices": 14,
+            "employees": 1429,
+            "employeesPer10kLaborForce": 4.45
           }
         ]
       }
@@ -13172,13 +13844,13 @@
       "stateName": "Massachusetts",
       "fips": "25",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.3,
-        "unemployed": 166328,
-        "employment": 3705532,
-        "laborForce": 3871860
+        "date": "2026-10",
+        "unemploymentRate": 4.2,
+        "unemployed": 164934,
+        "employment": 3721436,
+        "laborForce": 3886370
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 0.5,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -13336,6 +14008,14 @@
           {
             "date": "2026-08",
             "value": 4.3
+          },
+          {
+            "date": "2026-09",
+            "value": 4.3
+          },
+          {
+            "date": "2026-10",
+            "value": 4.2
           }
         ],
         "unemployed": [
@@ -13461,7 +14141,15 @@
           },
           {
             "date": "2026-08",
-            "value": 166328
+            "value": 166279
+          },
+          {
+            "date": "2026-09",
+            "value": 166922
+          },
+          {
+            "date": "2026-10",
+            "value": 164934
           }
         ],
         "employment": [
@@ -13587,7 +14275,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3705532
+            "value": 3705541
+          },
+          {
+            "date": "2026-09",
+            "value": 3713232
+          },
+          {
+            "date": "2026-10",
+            "value": 3721436
           }
         ],
         "laborForce": [
@@ -13713,22 +14409,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3871860
+            "value": 3871820
+          },
+          {
+            "date": "2026-09",
+            "value": 3880154
+          },
+          {
+            "date": "2026-10",
+            "value": 3886370
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -13788,6 +14480,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -13797,13 +14501,13 @@
       "stateName": "Michigan",
       "fips": "26",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 5,
-        "unemployed": 240500,
-        "employment": 4612004,
-        "laborForce": 4852504
+        "unemployed": 239311,
+        "employment": 4573531,
+        "laborForce": 4812842
       },
-      "unemploymentRateYoYDelta": 0.1,
+      "unemploymentRateYoYDelta": 1.1,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -13961,6 +14665,14 @@
           {
             "date": "2026-08",
             "value": 5
+          },
+          {
+            "date": "2026-09",
+            "value": 5
+          },
+          {
+            "date": "2026-10",
+            "value": 5
           }
         ],
         "unemployed": [
@@ -14086,7 +14798,15 @@
           },
           {
             "date": "2026-08",
-            "value": 240500
+            "value": 240486
+          },
+          {
+            "date": "2026-09",
+            "value": 240955
+          },
+          {
+            "date": "2026-10",
+            "value": 239311
           }
         ],
         "employment": [
@@ -14212,7 +14932,15 @@
           },
           {
             "date": "2026-08",
-            "value": 4612004
+            "value": 4611760
+          },
+          {
+            "date": "2026-09",
+            "value": 4585359
+          },
+          {
+            "date": "2026-10",
+            "value": 4573531
           }
         ],
         "laborForce": [
@@ -14338,22 +15066,18 @@
           },
           {
             "date": "2026-08",
-            "value": 4852504
+            "value": 4852246
+          },
+          {
+            "date": "2026-09",
+            "value": 4826314
+          },
+          {
+            "date": "2026-10",
+            "value": 4812842
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -14413,6 +15137,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -14422,13 +15158,13 @@
       "stateName": "Minnesota",
       "fips": "27",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.4,
-        "unemployed": 137026,
-        "employment": 2987499,
-        "laborForce": 3124525
+        "date": "2026-10",
+        "unemploymentRate": 4.6,
+        "unemployed": 145076,
+        "employment": 2983471,
+        "laborForce": 3128547
       },
-      "unemploymentRateYoYDelta": 0.5,
+      "unemploymentRateYoYDelta": 1.8,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -14586,6 +15322,14 @@
           {
             "date": "2026-08",
             "value": 4.4
+          },
+          {
+            "date": "2026-09",
+            "value": 4.5
+          },
+          {
+            "date": "2026-10",
+            "value": 4.6
           }
         ],
         "unemployed": [
@@ -14711,7 +15455,15 @@
           },
           {
             "date": "2026-08",
-            "value": 137026
+            "value": 137023
+          },
+          {
+            "date": "2026-09",
+            "value": 141140
+          },
+          {
+            "date": "2026-10",
+            "value": 145076
           }
         ],
         "employment": [
@@ -14837,7 +15589,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2987499
+            "value": 2987439
+          },
+          {
+            "date": "2026-09",
+            "value": 2984280
+          },
+          {
+            "date": "2026-10",
+            "value": 2983471
           }
         ],
         "laborForce": [
@@ -14963,22 +15723,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3124525
+            "value": 3124462
+          },
+          {
+            "date": "2026-09",
+            "value": 3125420
+          },
+          {
+            "date": "2026-10",
+            "value": 3128547
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -15038,6 +15794,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -15047,13 +15815,13 @@
       "stateName": "Mississippi",
       "fips": "28",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 3.4,
-        "unemployed": 43695,
-        "employment": 1230940,
-        "laborForce": 1274635
+        "unemployed": 43134,
+        "employment": 1224073,
+        "laborForce": 1267207
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.6,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -15211,6 +15979,14 @@
           {
             "date": "2026-08",
             "value": 3.4
+          },
+          {
+            "date": "2026-09",
+            "value": 3.3
+          },
+          {
+            "date": "2026-10",
+            "value": 3.4
           }
         ],
         "unemployed": [
@@ -15337,6 +16113,14 @@
           {
             "date": "2026-08",
             "value": 43695
+          },
+          {
+            "date": "2026-09",
+            "value": 42463
+          },
+          {
+            "date": "2026-10",
+            "value": 43134
           }
         ],
         "employment": [
@@ -15462,7 +16246,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1230940
+            "value": 1230919
+          },
+          {
+            "date": "2026-09",
+            "value": 1228025
+          },
+          {
+            "date": "2026-10",
+            "value": 1224073
           }
         ],
         "laborForce": [
@@ -15588,22 +16380,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1274635
+            "value": 1274614
+          },
+          {
+            "date": "2026-09",
+            "value": 1270488
+          },
+          {
+            "date": "2026-10",
+            "value": 1267207
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -15663,6 +16451,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -15672,13 +16472,13 @@
       "stateName": "Missouri",
       "fips": "29",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.5,
-        "unemployed": 112415,
-        "employment": 3057441,
-        "laborForce": 3169856
+        "date": "2026-10",
+        "unemploymentRate": 3.6,
+        "unemployed": 114494,
+        "employment": 3066669,
+        "laborForce": 3181163
       },
-      "unemploymentRateYoYDelta": -0.5,
+      "unemploymentRateYoYDelta": 0.1,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -15836,6 +16636,14 @@
           {
             "date": "2026-08",
             "value": 3.5
+          },
+          {
+            "date": "2026-09",
+            "value": 3.6
+          },
+          {
+            "date": "2026-10",
+            "value": 3.6
           }
         ],
         "unemployed": [
@@ -15962,6 +16770,14 @@
           {
             "date": "2026-08",
             "value": 112415
+          },
+          {
+            "date": "2026-09",
+            "value": 113643
+          },
+          {
+            "date": "2026-10",
+            "value": 114494
           }
         ],
         "employment": [
@@ -16087,7 +16903,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3057441
+            "value": 3057575
+          },
+          {
+            "date": "2026-09",
+            "value": 3060698
+          },
+          {
+            "date": "2026-10",
+            "value": 3066669
           }
         ],
         "laborForce": [
@@ -16213,22 +17037,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3169856
+            "value": 3169990
+          },
+          {
+            "date": "2026-09",
+            "value": 3174341
+          },
+          {
+            "date": "2026-10",
+            "value": 3181163
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -16288,6 +17108,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -16297,13 +17129,13 @@
       "stateName": "Montana",
       "fips": "30",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.2,
-        "unemployed": 18267,
-        "employment": 556375,
-        "laborForce": 574642
+        "date": "2026-10",
+        "unemploymentRate": 3.1,
+        "unemployed": 17690,
+        "employment": 557724,
+        "laborForce": 575414
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 0,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -16461,6 +17293,14 @@
           {
             "date": "2026-08",
             "value": 3.2
+          },
+          {
+            "date": "2026-09",
+            "value": 3.1
+          },
+          {
+            "date": "2026-10",
+            "value": 3.1
           }
         ],
         "unemployed": [
@@ -16587,6 +17427,14 @@
           {
             "date": "2026-08",
             "value": 18267
+          },
+          {
+            "date": "2026-09",
+            "value": 17891
+          },
+          {
+            "date": "2026-10",
+            "value": 17690
           }
         ],
         "employment": [
@@ -16712,7 +17560,15 @@
           },
           {
             "date": "2026-08",
-            "value": 556375
+            "value": 556365
+          },
+          {
+            "date": "2026-09",
+            "value": 556843
+          },
+          {
+            "date": "2026-10",
+            "value": 557724
           }
         ],
         "laborForce": [
@@ -16838,22 +17694,18 @@
           },
           {
             "date": "2026-08",
-            "value": 574642
+            "value": 574632
+          },
+          {
+            "date": "2026-09",
+            "value": 574734
+          },
+          {
+            "date": "2026-10",
+            "value": 575414
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -16913,6 +17765,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -16922,13 +17786,13 @@
       "stateName": "Nebraska",
       "fips": "31",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 2.9,
-        "unemployed": 31640,
-        "employment": 1064352,
-        "laborForce": 1095992
+        "date": "2026-10",
+        "unemploymentRate": 2.8,
+        "unemployed": 31142,
+        "employment": 1064235,
+        "laborForce": 1095377
       },
-      "unemploymentRateYoYDelta": 0,
+      "unemploymentRateYoYDelta": 0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -17086,6 +17950,14 @@
           {
             "date": "2026-08",
             "value": 2.9
+          },
+          {
+            "date": "2026-09",
+            "value": 2.9
+          },
+          {
+            "date": "2026-10",
+            "value": 2.8
           }
         ],
         "unemployed": [
@@ -17212,6 +18084,14 @@
           {
             "date": "2026-08",
             "value": 31640
+          },
+          {
+            "date": "2026-09",
+            "value": 31251
+          },
+          {
+            "date": "2026-10",
+            "value": 31142
           }
         ],
         "employment": [
@@ -17337,7 +18217,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1064352
+            "value": 1064314
+          },
+          {
+            "date": "2026-09",
+            "value": 1064094
+          },
+          {
+            "date": "2026-10",
+            "value": 1064235
           }
         ],
         "laborForce": [
@@ -17463,22 +18351,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1095992
+            "value": 1095954
+          },
+          {
+            "date": "2026-09",
+            "value": 1095345
+          },
+          {
+            "date": "2026-10",
+            "value": 1095377
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -17538,6 +18422,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -17547,13 +18443,13 @@
       "stateName": "Nevada",
       "fips": "32",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.8,
-        "unemployed": 81130,
-        "employment": 1594516,
-        "laborForce": 1675646
+        "date": "2026-10",
+        "unemploymentRate": 4.7,
+        "unemployed": 77667,
+        "employment": 1590857,
+        "laborForce": 1668524
       },
-      "unemploymentRateYoYDelta": -0.4,
+      "unemploymentRateYoYDelta": -0.5,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -17711,6 +18607,14 @@
           {
             "date": "2026-08",
             "value": 4.8
+          },
+          {
+            "date": "2026-09",
+            "value": 4.7
+          },
+          {
+            "date": "2026-10",
+            "value": 4.7
           }
         ],
         "unemployed": [
@@ -17836,7 +18740,15 @@
           },
           {
             "date": "2026-08",
-            "value": 81130
+            "value": 81119
+          },
+          {
+            "date": "2026-09",
+            "value": 78828
+          },
+          {
+            "date": "2026-10",
+            "value": 77667
           }
         ],
         "employment": [
@@ -17963,6 +18875,14 @@
           {
             "date": "2026-08",
             "value": 1594516
+          },
+          {
+            "date": "2026-09",
+            "value": 1591508
+          },
+          {
+            "date": "2026-10",
+            "value": 1590857
           }
         ],
         "laborForce": [
@@ -18088,22 +19008,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1675646
+            "value": 1675635
+          },
+          {
+            "date": "2026-09",
+            "value": 1670336
+          },
+          {
+            "date": "2026-10",
+            "value": 1668524
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -18163,6 +19079,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -18172,13 +19100,13 @@
       "stateName": "New Hampshire",
       "fips": "33",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 2.8,
-        "unemployed": 21377,
-        "employment": 752949,
-        "laborForce": 774326
+        "date": "2026-10",
+        "unemploymentRate": 2.5,
+        "unemployed": 19051,
+        "employment": 754602,
+        "laborForce": 773653
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.2,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -18336,6 +19264,14 @@
           {
             "date": "2026-08",
             "value": 2.8
+          },
+          {
+            "date": "2026-09",
+            "value": 2.6
+          },
+          {
+            "date": "2026-10",
+            "value": 2.5
           }
         ],
         "unemployed": [
@@ -18461,7 +19397,15 @@
           },
           {
             "date": "2026-08",
-            "value": 21377
+            "value": 21376
+          },
+          {
+            "date": "2026-09",
+            "value": 20176
+          },
+          {
+            "date": "2026-10",
+            "value": 19051
           }
         ],
         "employment": [
@@ -18587,7 +19531,15 @@
           },
           {
             "date": "2026-08",
-            "value": 752949
+            "value": 752954
+          },
+          {
+            "date": "2026-09",
+            "value": 753672
+          },
+          {
+            "date": "2026-10",
+            "value": 754602
           }
         ],
         "laborForce": [
@@ -18713,22 +19665,18 @@
           },
           {
             "date": "2026-08",
-            "value": 774326
+            "value": 774330
+          },
+          {
+            "date": "2026-09",
+            "value": 773848
+          },
+          {
+            "date": "2026-10",
+            "value": 773653
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -18788,6 +19736,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -18797,22 +19757,22 @@
       "stateName": "New Jersey",
       "fips": "34",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.3,
-        "unemployed": 212716,
-        "employment": 4705446,
-        "laborForce": 4918162
+        "date": "2026-10",
+        "unemploymentRate": 4.2,
+        "unemployed": 206766,
+        "employment": 4735418,
+        "laborForce": 4942184
       },
-      "unemploymentRateYoYDelta": -1.2,
+      "unemploymentRateYoYDelta": -0.3,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "xlsx",
         "recordsIncluded": true,
-        "notices": 1056,
+        "notices": 1070,
         "dateRange": {
           "earliest": "2016-01-01",
-          "latest": "2026-10-01"
+          "latest": "2026-12-01"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -18836,9 +19796,9 @@
         "warnEmployeesPer10kLaborForce": 100,
         "unemploymentRateYoYDelta": 0
       },
-      "warnEmployees12m": 18901,
-      "warnNotices12m": 145,
-      "warnEmployeesPer10kLaborForce": 38.43,
+      "warnEmployees12m": 16855,
+      "warnNotices12m": 134,
+      "warnEmployeesPer10kLaborForce": 34.1,
       "series": {
         "unemploymentRate": [
           {
@@ -18964,6 +19924,14 @@
           {
             "date": "2026-08",
             "value": 4.3
+          },
+          {
+            "date": "2026-09",
+            "value": 4.2
+          },
+          {
+            "date": "2026-10",
+            "value": 4.2
           }
         ],
         "unemployed": [
@@ -19089,7 +20057,15 @@
           },
           {
             "date": "2026-08",
-            "value": 212716
+            "value": 212721
+          },
+          {
+            "date": "2026-09",
+            "value": 209071
+          },
+          {
+            "date": "2026-10",
+            "value": 206766
           }
         ],
         "employment": [
@@ -19215,7 +20191,15 @@
           },
           {
             "date": "2026-08",
-            "value": 4705446
+            "value": 4705375
+          },
+          {
+            "date": "2026-09",
+            "value": 4719527
+          },
+          {
+            "date": "2026-10",
+            "value": 4735418
           }
         ],
         "laborForce": [
@@ -19341,22 +20325,18 @@
           },
           {
             "date": "2026-08",
-            "value": 4918162
+            "value": 4918096
+          },
+          {
+            "date": "2026-09",
+            "value": 4928598
+          },
+          {
+            "date": "2026-10",
+            "value": 4942184
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 15,
-            "employees": 2213,
-            "employeesPer10kLaborForce": 4.5
-          },
-          {
-            "date": "2025-10",
-            "notices": 19,
-            "employees": 2496,
-            "employeesPer10kLaborForce": 5.08
-          },
           {
             "date": "2025-11",
             "notices": 10,
@@ -19402,8 +20382,8 @@
           {
             "date": "2026-06",
             "notices": 13,
-            "employees": 1058,
-            "employeesPer10kLaborForce": 2.16
+            "employees": 1066,
+            "employeesPer10kLaborForce": 2.17
           },
           {
             "date": "2026-07",
@@ -19416,6 +20396,18 @@
             "notices": 8,
             "employees": 997,
             "employeesPer10kLaborForce": 2.03
+          },
+          {
+            "date": "2026-09",
+            "notices": 14,
+            "employees": 1785,
+            "employeesPer10kLaborForce": 3.62
+          },
+          {
+            "date": "2026-10",
+            "notices": 9,
+            "employees": 870,
+            "employeesPer10kLaborForce": 1.76
           }
         ]
       }
@@ -19425,13 +20417,13 @@
       "stateName": "New Mexico",
       "fips": "35",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.7,
-        "unemployed": 45722,
-        "employment": 924066,
-        "laborForce": 969788
+        "date": "2026-10",
+        "unemploymentRate": 4.8,
+        "unemployed": 46289,
+        "employment": 922106,
+        "laborForce": 968395
       },
-      "unemploymentRateYoYDelta": 0.6,
+      "unemploymentRateYoYDelta": 1,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -19589,6 +20581,14 @@
           {
             "date": "2026-08",
             "value": 4.7
+          },
+          {
+            "date": "2026-09",
+            "value": 4.7
+          },
+          {
+            "date": "2026-10",
+            "value": 4.8
           }
         ],
         "unemployed": [
@@ -19714,7 +20714,15 @@
           },
           {
             "date": "2026-08",
-            "value": 45722
+            "value": 45714
+          },
+          {
+            "date": "2026-09",
+            "value": 45960
+          },
+          {
+            "date": "2026-10",
+            "value": 46289
           }
         ],
         "employment": [
@@ -19840,7 +20848,15 @@
           },
           {
             "date": "2026-08",
-            "value": 924066
+            "value": 923962
+          },
+          {
+            "date": "2026-09",
+            "value": 922268
+          },
+          {
+            "date": "2026-10",
+            "value": 922106
           }
         ],
         "laborForce": [
@@ -19966,22 +20982,18 @@
           },
           {
             "date": "2026-08",
-            "value": 969788
+            "value": 969676
+          },
+          {
+            "date": "2026-09",
+            "value": 968228
+          },
+          {
+            "date": "2026-10",
+            "value": 968395
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -20041,6 +21053,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -20050,13 +21074,13 @@
       "stateName": "New York",
       "fips": "36",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.3,
-        "unemployed": 432957,
-        "employment": 9596956,
-        "laborForce": 10029913
+        "date": "2026-10",
+        "unemploymentRate": 4.2,
+        "unemployed": 422359,
+        "employment": 9606847,
+        "laborForce": 10029206
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 0.1,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -20217,6 +21241,14 @@
           {
             "date": "2026-08",
             "value": 4.3
+          },
+          {
+            "date": "2026-09",
+            "value": 4.3
+          },
+          {
+            "date": "2026-10",
+            "value": 4.2
           }
         ],
         "unemployed": [
@@ -20342,7 +21374,15 @@
           },
           {
             "date": "2026-08",
-            "value": 432957
+            "value": 432954
+          },
+          {
+            "date": "2026-09",
+            "value": 431761
+          },
+          {
+            "date": "2026-10",
+            "value": 422359
           }
         ],
         "employment": [
@@ -20468,7 +21508,15 @@
           },
           {
             "date": "2026-08",
-            "value": 9596956
+            "value": 9596919
+          },
+          {
+            "date": "2026-09",
+            "value": 9595599
+          },
+          {
+            "date": "2026-10",
+            "value": 9606847
           }
         ],
         "laborForce": [
@@ -20594,22 +21642,18 @@
           },
           {
             "date": "2026-08",
-            "value": 10029913
+            "value": 10029873
+          },
+          {
+            "date": "2026-09",
+            "value": 10027360
+          },
+          {
+            "date": "2026-10",
+            "value": 10029206
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -20669,6 +21713,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -20678,22 +21734,22 @@
       "stateName": "North Carolina",
       "fips": "37",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.5,
-        "unemployed": 182042,
-        "employment": 5049056,
-        "laborForce": 5231098
+        "date": "2026-10",
+        "unemploymentRate": 3.4,
+        "unemployed": 178559,
+        "employment": 5063140,
+        "laborForce": 5241699
       },
-      "unemploymentRateYoYDelta": -0.4,
+      "unemploymentRateYoYDelta": -0.1,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "csv",
         "recordsIncluded": true,
-        "notices": 62,
+        "notices": 72,
         "dateRange": {
           "earliest": "2026-01-07",
-          "latest": "2026-09-28"
+          "latest": "2026-12-01"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -20711,15 +21767,15 @@
       "rankStatus": "ranked",
       "rankIneligibleReason": null,
       "rank": 6,
-      "pressureScore": 19,
+      "pressureScore": 8,
       "pressureLevel": "Low",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 16.67,
+        "warnEmployeesPer10kLaborForce": 0,
         "unemploymentRateYoYDelta": 25
       },
-      "warnEmployees12m": 5430,
-      "warnNotices12m": 56,
-      "warnEmployeesPer10kLaborForce": 10.38,
+      "warnEmployees12m": 6885,
+      "warnNotices12m": 70,
+      "warnEmployeesPer10kLaborForce": 13.14,
       "series": {
         "unemploymentRate": [
           {
@@ -20845,6 +21901,14 @@
           {
             "date": "2026-08",
             "value": 3.5
+          },
+          {
+            "date": "2026-09",
+            "value": 3.4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.4
           }
         ],
         "unemployed": [
@@ -20970,7 +22034,15 @@
           },
           {
             "date": "2026-08",
-            "value": 182042
+            "value": 182034
+          },
+          {
+            "date": "2026-09",
+            "value": 179813
+          },
+          {
+            "date": "2026-10",
+            "value": 178559
           }
         ],
         "employment": [
@@ -21096,7 +22168,15 @@
           },
           {
             "date": "2026-08",
-            "value": 5049056
+            "value": 5049120
+          },
+          {
+            "date": "2026-09",
+            "value": 5053919
+          },
+          {
+            "date": "2026-10",
+            "value": 5063140
           }
         ],
         "laborForce": [
@@ -21222,22 +22302,18 @@
           },
           {
             "date": "2026-08",
-            "value": 5231098
+            "value": 5231154
+          },
+          {
+            "date": "2026-09",
+            "value": 5233732
+          },
+          {
+            "date": "2026-10",
+            "value": 5241699
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -21297,6 +22373,18 @@
             "notices": 1,
             "employees": 73,
             "employeesPer10kLaborForce": 0.14
+          },
+          {
+            "date": "2026-09",
+            "notices": 6,
+            "employees": 834,
+            "employeesPer10kLaborForce": 1.59
+          },
+          {
+            "date": "2026-10",
+            "notices": 8,
+            "employees": 621,
+            "employeesPer10kLaborForce": 1.18
           }
         ]
       }
@@ -21306,13 +22394,13 @@
       "stateName": "North Dakota",
       "fips": "38",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 2.2,
-        "unemployed": 9502,
-        "employment": 421012,
-        "laborForce": 430514
+        "unemployed": 9637,
+        "employment": 420998,
+        "laborForce": 430635
       },
-      "unemploymentRateYoYDelta": -0.4,
+      "unemploymentRateYoYDelta": 0,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -21470,6 +22558,14 @@
           {
             "date": "2026-08",
             "value": 2.2
+          },
+          {
+            "date": "2026-09",
+            "value": 2.2
+          },
+          {
+            "date": "2026-10",
+            "value": 2.2
           }
         ],
         "unemployed": [
@@ -21595,7 +22691,15 @@
           },
           {
             "date": "2026-08",
-            "value": 9502
+            "value": 9503
+          },
+          {
+            "date": "2026-09",
+            "value": 9516
+          },
+          {
+            "date": "2026-10",
+            "value": 9637
           }
         ],
         "employment": [
@@ -21721,7 +22825,15 @@
           },
           {
             "date": "2026-08",
-            "value": 421012
+            "value": 421008
+          },
+          {
+            "date": "2026-09",
+            "value": 420733
+          },
+          {
+            "date": "2026-10",
+            "value": 420998
           }
         ],
         "laborForce": [
@@ -21847,22 +22959,18 @@
           },
           {
             "date": "2026-08",
-            "value": 430514
+            "value": 430511
+          },
+          {
+            "date": "2026-09",
+            "value": 430249
+          },
+          {
+            "date": "2026-10",
+            "value": 430635
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -21922,6 +23030,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -21931,13 +23051,13 @@
       "stateName": "Ohio",
       "fips": "39",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.3,
-        "unemployed": 195290,
-        "employment": 5662115,
-        "laborForce": 5857405
+        "date": "2026-10",
+        "unemploymentRate": 3.4,
+        "unemployed": 199138,
+        "employment": 5668529,
+        "laborForce": 5867667
       },
-      "unemploymentRateYoYDelta": -1.1,
+      "unemploymentRateYoYDelta": -0.5,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -22098,6 +23218,14 @@
           {
             "date": "2026-08",
             "value": 3.3
+          },
+          {
+            "date": "2026-09",
+            "value": 3.4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.4
           }
         ],
         "unemployed": [
@@ -22223,7 +23351,15 @@
           },
           {
             "date": "2026-08",
-            "value": 195290
+            "value": 195315
+          },
+          {
+            "date": "2026-09",
+            "value": 196376
+          },
+          {
+            "date": "2026-10",
+            "value": 199138
           }
         ],
         "employment": [
@@ -22349,7 +23485,15 @@
           },
           {
             "date": "2026-08",
-            "value": 5662115
+            "value": 5662386
+          },
+          {
+            "date": "2026-09",
+            "value": 5657280
+          },
+          {
+            "date": "2026-10",
+            "value": 5668529
           }
         ],
         "laborForce": [
@@ -22475,22 +23619,18 @@
           },
           {
             "date": "2026-08",
-            "value": 5857405
+            "value": 5857701
+          },
+          {
+            "date": "2026-09",
+            "value": 5853656
+          },
+          {
+            "date": "2026-10",
+            "value": 5867667
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -22550,6 +23690,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -22559,13 +23711,13 @@
       "stateName": "Oklahoma",
       "fips": "40",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.3,
-        "unemployed": 85170,
-        "employment": 1912849,
-        "laborForce": 1998019
+        "date": "2026-10",
+        "unemploymentRate": 4.1,
+        "unemployed": 82746,
+        "employment": 1920379,
+        "laborForce": 2003125
       },
-      "unemploymentRateYoYDelta": 0.9,
+      "unemploymentRateYoYDelta": 0.8,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -22723,6 +23875,14 @@
           {
             "date": "2026-08",
             "value": 4.3
+          },
+          {
+            "date": "2026-09",
+            "value": 4.2
+          },
+          {
+            "date": "2026-10",
+            "value": 4.1
           }
         ],
         "unemployed": [
@@ -22848,7 +24008,15 @@
           },
           {
             "date": "2026-08",
-            "value": 85170
+            "value": 85182
+          },
+          {
+            "date": "2026-09",
+            "value": 84203
+          },
+          {
+            "date": "2026-10",
+            "value": 82746
           }
         ],
         "employment": [
@@ -22974,7 +24142,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1912849
+            "value": 1912819
+          },
+          {
+            "date": "2026-09",
+            "value": 1915401
+          },
+          {
+            "date": "2026-10",
+            "value": 1920379
           }
         ],
         "laborForce": [
@@ -23100,22 +24276,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1998019
+            "value": 1998001
+          },
+          {
+            "date": "2026-09",
+            "value": 1999604
+          },
+          {
+            "date": "2026-10",
+            "value": 2003125
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -23175,6 +24347,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -23184,13 +24368,13 @@
       "stateName": "Oregon",
       "fips": "41",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 5.1,
-        "unemployed": 112968,
-        "employment": 2095305,
-        "laborForce": 2208273
+        "date": "2026-10",
+        "unemploymentRate": 4.9,
+        "unemployed": 107546,
+        "employment": 2109099,
+        "laborForce": 2216645
       },
-      "unemploymentRateYoYDelta": -0.2,
+      "unemploymentRateYoYDelta": 0.8,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -23203,7 +24387,7 @@
         },
         "buildStatus": "preserved",
         "dataFreshness": "preserved",
-        "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+        "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
         "preservationReason": null,
         "adapter": "fetchOR",
         "name": "Oregon WARN Act Notices",
@@ -23351,6 +24535,14 @@
           {
             "date": "2026-08",
             "value": 5.1
+          },
+          {
+            "date": "2026-09",
+            "value": 5
+          },
+          {
+            "date": "2026-10",
+            "value": 4.9
           }
         ],
         "unemployed": [
@@ -23476,7 +24668,15 @@
           },
           {
             "date": "2026-08",
-            "value": 112968
+            "value": 112890
+          },
+          {
+            "date": "2026-09",
+            "value": 109522
+          },
+          {
+            "date": "2026-10",
+            "value": 107546
           }
         ],
         "employment": [
@@ -23602,7 +24802,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2095305
+            "value": 2095431
+          },
+          {
+            "date": "2026-09",
+            "value": 2102247
+          },
+          {
+            "date": "2026-10",
+            "value": 2109099
           }
         ],
         "laborForce": [
@@ -23728,22 +24936,18 @@
           },
           {
             "date": "2026-08",
-            "value": 2208273
+            "value": 2208321
+          },
+          {
+            "date": "2026-09",
+            "value": 2211769
+          },
+          {
+            "date": "2026-10",
+            "value": 2216645
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 7,
-            "employees": 411,
-            "employeesPer10kLaborForce": 1.85
-          },
-          {
-            "date": "2025-10",
-            "notices": 11,
-            "employees": 869,
-            "employeesPer10kLaborForce": 3.94
-          },
           {
             "date": "2025-11",
             "notices": 5,
@@ -23803,6 +25007,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -23812,19 +25028,19 @@
       "stateName": "Pennsylvania",
       "fips": "42",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.7,
-        "unemployed": 249694,
-        "employment": 6409441,
-        "laborForce": 6659135
+        "date": "2026-10",
+        "unemploymentRate": 3.5,
+        "unemployed": 232479,
+        "employment": 6425923,
+        "laborForce": 6658402
       },
-      "unemploymentRateYoYDelta": -0.7,
+      "unemploymentRateYoYDelta": -0.2,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "html",
         "recordsIncluded": true,
-        "notices": 261,
+        "notices": 270,
         "dateRange": {
           "earliest": null,
           "latest": null
@@ -23979,6 +25195,14 @@
           {
             "date": "2026-08",
             "value": 3.7
+          },
+          {
+            "date": "2026-09",
+            "value": 3.6
+          },
+          {
+            "date": "2026-10",
+            "value": 3.5
           }
         ],
         "unemployed": [
@@ -24104,7 +25328,15 @@
           },
           {
             "date": "2026-08",
-            "value": 249694
+            "value": 249693
+          },
+          {
+            "date": "2026-09",
+            "value": 240525
+          },
+          {
+            "date": "2026-10",
+            "value": 232479
           }
         ],
         "employment": [
@@ -24230,7 +25462,15 @@
           },
           {
             "date": "2026-08",
-            "value": 6409441
+            "value": 6409550
+          },
+          {
+            "date": "2026-09",
+            "value": 6422846
+          },
+          {
+            "date": "2026-10",
+            "value": 6425923
           }
         ],
         "laborForce": [
@@ -24356,22 +25596,18 @@
           },
           {
             "date": "2026-08",
-            "value": 6659135
+            "value": 6659243
+          },
+          {
+            "date": "2026-09",
+            "value": 6663371
+          },
+          {
+            "date": "2026-10",
+            "value": 6658402
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -24431,6 +25667,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -24440,13 +25688,13 @@
       "stateName": "Rhode Island",
       "fips": "44",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.7,
-        "unemployed": 21350,
-        "employment": 555779,
-        "laborForce": 577129
+        "date": "2026-10",
+        "unemploymentRate": 3.5,
+        "unemployed": 20263,
+        "employment": 557163,
+        "laborForce": 577426
       },
-      "unemploymentRateYoYDelta": -0.6,
+      "unemploymentRateYoYDelta": -0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -24604,6 +25852,14 @@
           {
             "date": "2026-08",
             "value": 3.7
+          },
+          {
+            "date": "2026-09",
+            "value": 3.6
+          },
+          {
+            "date": "2026-10",
+            "value": 3.5
           }
         ],
         "unemployed": [
@@ -24729,7 +25985,15 @@
           },
           {
             "date": "2026-08",
-            "value": 21350
+            "value": 21388
+          },
+          {
+            "date": "2026-09",
+            "value": 20804
+          },
+          {
+            "date": "2026-10",
+            "value": 20263
           }
         ],
         "employment": [
@@ -24855,7 +26119,15 @@
           },
           {
             "date": "2026-08",
-            "value": 555779
+            "value": 555781
+          },
+          {
+            "date": "2026-09",
+            "value": 556248
+          },
+          {
+            "date": "2026-10",
+            "value": 557163
           }
         ],
         "laborForce": [
@@ -24981,22 +26253,18 @@
           },
           {
             "date": "2026-08",
-            "value": 577129
+            "value": 577169
+          },
+          {
+            "date": "2026-09",
+            "value": 577052
+          },
+          {
+            "date": "2026-10",
+            "value": 577426
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -25056,6 +26324,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -25065,13 +26345,13 @@
       "stateName": "South Carolina",
       "fips": "45",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.1,
-        "unemployed": 109048,
-        "employment": 2566682,
-        "laborForce": 2675730
+        "date": "2026-10",
+        "unemploymentRate": 3.9,
+        "unemployed": 105932,
+        "employment": 2579612,
+        "laborForce": 2685544
       },
-      "unemploymentRateYoYDelta": -0.5,
+      "unemploymentRateYoYDelta": 0.5,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -25229,6 +26509,14 @@
           {
             "date": "2026-08",
             "value": 4.1
+          },
+          {
+            "date": "2026-09",
+            "value": 4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.9
           }
         ],
         "unemployed": [
@@ -25354,7 +26642,15 @@
           },
           {
             "date": "2026-08",
-            "value": 109048
+            "value": 109036
+          },
+          {
+            "date": "2026-09",
+            "value": 106679
+          },
+          {
+            "date": "2026-10",
+            "value": 105932
           }
         ],
         "employment": [
@@ -25480,7 +26776,15 @@
           },
           {
             "date": "2026-08",
-            "value": 2566682
+            "value": 2566782
+          },
+          {
+            "date": "2026-09",
+            "value": 2573329
+          },
+          {
+            "date": "2026-10",
+            "value": 2579612
           }
         ],
         "laborForce": [
@@ -25606,22 +26910,18 @@
           },
           {
             "date": "2026-08",
-            "value": 2675730
+            "value": 2675818
+          },
+          {
+            "date": "2026-09",
+            "value": 2680008
+          },
+          {
+            "date": "2026-10",
+            "value": 2685544
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -25681,6 +26981,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -25690,13 +27002,13 @@
       "stateName": "South Dakota",
       "fips": "46",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 2,
-        "unemployed": 9628,
-        "employment": 476316,
-        "laborForce": 485944
+        "unemployed": 9612,
+        "employment": 473828,
+        "laborForce": 483440
       },
-      "unemploymentRateYoYDelta": -0.1,
+      "unemploymentRateYoYDelta": 0.2,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -25854,6 +27166,14 @@
           {
             "date": "2026-08",
             "value": 2
+          },
+          {
+            "date": "2026-09",
+            "value": 2
+          },
+          {
+            "date": "2026-10",
+            "value": 2
           }
         ],
         "unemployed": [
@@ -25979,7 +27299,15 @@
           },
           {
             "date": "2026-08",
-            "value": 9628
+            "value": 9620
+          },
+          {
+            "date": "2026-09",
+            "value": 9560
+          },
+          {
+            "date": "2026-10",
+            "value": 9612
           }
         ],
         "employment": [
@@ -26105,7 +27433,15 @@
           },
           {
             "date": "2026-08",
-            "value": 476316
+            "value": 476329
+          },
+          {
+            "date": "2026-09",
+            "value": 475101
+          },
+          {
+            "date": "2026-10",
+            "value": 473828
           }
         ],
         "laborForce": [
@@ -26231,22 +27567,18 @@
           },
           {
             "date": "2026-08",
-            "value": 485944
+            "value": 485949
+          },
+          {
+            "date": "2026-09",
+            "value": 484661
+          },
+          {
+            "date": "2026-10",
+            "value": 483440
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -26306,6 +27638,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -26315,13 +27659,13 @@
       "stateName": "Tennessee",
       "fips": "47",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 3.4,
-        "unemployed": 119623,
-        "employment": 3366389,
-        "laborForce": 3486012
+        "unemployed": 119284,
+        "employment": 3387082,
+        "laborForce": 3506366
       },
-      "unemploymentRateYoYDelta": -0.1,
+      "unemploymentRateYoYDelta": 0.2,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -26482,6 +27826,14 @@
           {
             "date": "2026-08",
             "value": 3.4
+          },
+          {
+            "date": "2026-09",
+            "value": 3.4
+          },
+          {
+            "date": "2026-10",
+            "value": 3.4
           }
         ],
         "unemployed": [
@@ -26607,7 +27959,15 @@
           },
           {
             "date": "2026-08",
-            "value": 119623
+            "value": 119619
+          },
+          {
+            "date": "2026-09",
+            "value": 117941
+          },
+          {
+            "date": "2026-10",
+            "value": 119284
           }
         ],
         "employment": [
@@ -26733,7 +28093,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3366389
+            "value": 3366476
+          },
+          {
+            "date": "2026-09",
+            "value": 3372377
+          },
+          {
+            "date": "2026-10",
+            "value": 3387082
           }
         ],
         "laborForce": [
@@ -26859,22 +28227,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3486012
+            "value": 3486095
+          },
+          {
+            "date": "2026-09",
+            "value": 3490318
+          },
+          {
+            "date": "2026-10",
+            "value": 3506366
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -26934,6 +28298,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -26943,13 +28319,13 @@
       "stateName": "Texas",
       "fips": "48",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 4.4,
-        "unemployed": 707524,
-        "employment": 15225115,
-        "laborForce": 15932639
+        "unemployed": 700347,
+        "employment": 15264520,
+        "laborForce": 15964867
       },
-      "unemploymentRateYoYDelta": 0.2,
+      "unemploymentRateYoYDelta": 0.4,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -27110,6 +28486,14 @@
           {
             "date": "2026-08",
             "value": 4.4
+          },
+          {
+            "date": "2026-09",
+            "value": 4.4
+          },
+          {
+            "date": "2026-10",
+            "value": 4.4
           }
         ],
         "unemployed": [
@@ -27235,7 +28619,15 @@
           },
           {
             "date": "2026-08",
-            "value": 707524
+            "value": 707510
+          },
+          {
+            "date": "2026-09",
+            "value": 701977
+          },
+          {
+            "date": "2026-10",
+            "value": 700347
           }
         ],
         "employment": [
@@ -27361,7 +28753,15 @@
           },
           {
             "date": "2026-08",
-            "value": 15225115
+            "value": 15225124
+          },
+          {
+            "date": "2026-09",
+            "value": 15246362
+          },
+          {
+            "date": "2026-10",
+            "value": 15264520
           }
         ],
         "laborForce": [
@@ -27487,22 +28887,18 @@
           },
           {
             "date": "2026-08",
-            "value": 15932639
+            "value": 15932634
+          },
+          {
+            "date": "2026-09",
+            "value": 15948339
+          },
+          {
+            "date": "2026-10",
+            "value": 15964867
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -27562,6 +28958,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -27571,13 +28979,13 @@
       "stateName": "Utah",
       "fips": "49",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 3.5,
-        "unemployed": 64108,
-        "employment": 1762183,
-        "laborForce": 1826291
+        "unemployed": 64096,
+        "employment": 1776103,
+        "laborForce": 1840199
       },
-      "unemploymentRateYoYDelta": -0.1,
+      "unemploymentRateYoYDelta": 0.5,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -27735,6 +29143,14 @@
           {
             "date": "2026-08",
             "value": 3.5
+          },
+          {
+            "date": "2026-09",
+            "value": 3.5
+          },
+          {
+            "date": "2026-10",
+            "value": 3.5
           }
         ],
         "unemployed": [
@@ -27860,7 +29276,15 @@
           },
           {
             "date": "2026-08",
-            "value": 64108
+            "value": 64096
+          },
+          {
+            "date": "2026-09",
+            "value": 63247
+          },
+          {
+            "date": "2026-10",
+            "value": 64096
           }
         ],
         "employment": [
@@ -27986,7 +29410,15 @@
           },
           {
             "date": "2026-08",
-            "value": 1762183
+            "value": 1762226
+          },
+          {
+            "date": "2026-09",
+            "value": 1768679
+          },
+          {
+            "date": "2026-10",
+            "value": 1776103
           }
         ],
         "laborForce": [
@@ -28112,22 +29544,18 @@
           },
           {
             "date": "2026-08",
-            "value": 1826291
+            "value": 1826322
+          },
+          {
+            "date": "2026-09",
+            "value": 1831926
+          },
+          {
+            "date": "2026-10",
+            "value": 1840199
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -28187,6 +29615,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -28196,13 +29636,13 @@
       "stateName": "Vermont",
       "fips": "50",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 2.6,
-        "unemployed": 8701,
-        "employment": 329224,
-        "laborForce": 337925
+        "unemployed": 8771,
+        "employment": 329321,
+        "laborForce": 338092
       },
-      "unemploymentRateYoYDelta": 0,
+      "unemploymentRateYoYDelta": 0.6,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -28360,6 +29800,14 @@
           {
             "date": "2026-08",
             "value": 2.6
+          },
+          {
+            "date": "2026-09",
+            "value": 2.6
+          },
+          {
+            "date": "2026-10",
+            "value": 2.6
           }
         ],
         "unemployed": [
@@ -28485,7 +29933,15 @@
           },
           {
             "date": "2026-08",
-            "value": 8701
+            "value": 8699
+          },
+          {
+            "date": "2026-09",
+            "value": 8744
+          },
+          {
+            "date": "2026-10",
+            "value": 8771
           }
         ],
         "employment": [
@@ -28611,7 +30067,15 @@
           },
           {
             "date": "2026-08",
-            "value": 329224
+            "value": 329232
+          },
+          {
+            "date": "2026-09",
+            "value": 329145
+          },
+          {
+            "date": "2026-10",
+            "value": 329321
           }
         ],
         "laborForce": [
@@ -28737,22 +30201,18 @@
           },
           {
             "date": "2026-08",
-            "value": 337925
+            "value": 337931
+          },
+          {
+            "date": "2026-09",
+            "value": 337889
+          },
+          {
+            "date": "2026-10",
+            "value": 338092
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -28812,6 +30272,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -28821,22 +30293,22 @@
       "stateName": "Virginia",
       "fips": "51",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 3.6,
-        "unemployed": 160408,
-        "employment": 4304756,
-        "laborForce": 4465164
+        "unemployed": 160617,
+        "employment": 4301165,
+        "laborForce": 4461782
       },
-      "unemploymentRateYoYDelta": 0.3,
+      "unemploymentRateYoYDelta": 0.8,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
         "sourceType": "csv",
         "recordsIncluded": true,
-        "notices": 780,
+        "notices": 789,
         "dateRange": {
           "earliest": "2016-01-04",
-          "latest": "2026-10-02"
+          "latest": "2026-12-02"
         },
         "buildStatus": "ok",
         "dataFreshness": null,
@@ -28853,16 +30325,16 @@
       "rankEligible": true,
       "rankStatus": "ranked",
       "rankIneligibleReason": null,
-      "rank": 3,
-      "pressureScore": 65,
+      "rank": 4,
+      "pressureScore": 51,
       "pressureLevel": "Elevated",
       "pressurePercentiles": {
-        "warnEmployeesPer10kLaborForce": 50,
-        "unemploymentRateYoYDelta": 100
+        "warnEmployeesPer10kLaborForce": 40,
+        "unemploymentRateYoYDelta": 75
       },
-      "warnEmployees12m": 8007,
-      "warnNotices12m": 72,
-      "warnEmployeesPer10kLaborForce": 17.93,
+      "warnEmployees12m": 8544,
+      "warnNotices12m": 70,
+      "warnEmployeesPer10kLaborForce": 19.15,
       "series": {
         "unemploymentRate": [
           {
@@ -28987,6 +30459,14 @@
           },
           {
             "date": "2026-08",
+            "value": 3.6
+          },
+          {
+            "date": "2026-09",
+            "value": 3.6
+          },
+          {
+            "date": "2026-10",
             "value": 3.6
           }
         ],
@@ -29113,7 +30593,15 @@
           },
           {
             "date": "2026-08",
-            "value": 160408
+            "value": 160485
+          },
+          {
+            "date": "2026-09",
+            "value": 159646
+          },
+          {
+            "date": "2026-10",
+            "value": 160617
           }
         ],
         "employment": [
@@ -29239,7 +30727,15 @@
           },
           {
             "date": "2026-08",
-            "value": 4304756
+            "value": 4304850
+          },
+          {
+            "date": "2026-09",
+            "value": 4301575
+          },
+          {
+            "date": "2026-10",
+            "value": 4301165
           }
         ],
         "laborForce": [
@@ -29365,22 +30861,18 @@
           },
           {
             "date": "2026-08",
-            "value": 4465164
+            "value": 4465335
+          },
+          {
+            "date": "2026-09",
+            "value": 4461221
+          },
+          {
+            "date": "2026-10",
+            "value": 4461782
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 1,
-            "employees": 1,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 14,
-            "employees": 782,
-            "employeesPer10kLaborForce": 1.75
-          },
           {
             "date": "2025-11",
             "notices": 3,
@@ -29401,33 +30893,33 @@
           },
           {
             "date": "2026-02",
-            "notices": 6,
-            "employees": 410,
+            "notices": 7,
+            "employees": 411,
             "employeesPer10kLaborForce": 0.91
           },
           {
             "date": "2026-03",
             "notices": 5,
-            "employees": 408,
+            "employees": 410,
             "employeesPer10kLaborForce": 0.91
           },
           {
             "date": "2026-04",
             "notices": 7,
-            "employees": 938,
+            "employees": 939,
             "employeesPer10kLaborForce": 2.09
           },
           {
             "date": "2026-05",
             "notices": 8,
-            "employees": 1456,
-            "employeesPer10kLaborForce": 3.24
+            "employees": 1459,
+            "employeesPer10kLaborForce": 3.25
           },
           {
             "date": "2026-06",
             "notices": 9,
-            "employees": 784,
-            "employeesPer10kLaborForce": 1.75
+            "employees": 791,
+            "employeesPer10kLaborForce": 1.77
           },
           {
             "date": "2026-07",
@@ -29440,6 +30932,18 @@
             "notices": 4,
             "employees": 627,
             "employeesPer10kLaborForce": 1.4
+          },
+          {
+            "date": "2026-09",
+            "notices": 4,
+            "employees": 526,
+            "employeesPer10kLaborForce": 1.18
+          },
+          {
+            "date": "2026-10",
+            "notices": 8,
+            "employees": 780,
+            "employeesPer10kLaborForce": 1.75
           }
         ]
       }
@@ -29449,13 +30953,13 @@
       "stateName": "Washington",
       "fips": "53",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 4.9,
-        "unemployed": 197474,
-        "employment": 3846217,
-        "laborForce": 4043691
+        "date": "2026-10",
+        "unemploymentRate": 4.7,
+        "unemployed": 190022,
+        "employment": 3861225,
+        "laborForce": 4051247
       },
-      "unemploymentRateYoYDelta": 0.3,
+      "unemploymentRateYoYDelta": 0.1,
       "warnCoverageStatus": "manual-only",
       "warnCoverage": {
         "sourceStatus": "manual-only",
@@ -29613,6 +31117,14 @@
           {
             "date": "2026-08",
             "value": 4.9
+          },
+          {
+            "date": "2026-09",
+            "value": 4.8
+          },
+          {
+            "date": "2026-10",
+            "value": 4.7
           }
         ],
         "unemployed": [
@@ -29738,7 +31250,15 @@
           },
           {
             "date": "2026-08",
-            "value": 197474
+            "value": 197389
+          },
+          {
+            "date": "2026-09",
+            "value": 192849
+          },
+          {
+            "date": "2026-10",
+            "value": 190022
           }
         ],
         "employment": [
@@ -29864,7 +31384,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3846217
+            "value": 3846307
+          },
+          {
+            "date": "2026-09",
+            "value": 3852454
+          },
+          {
+            "date": "2026-10",
+            "value": 3861225
           }
         ],
         "laborForce": [
@@ -29990,22 +31518,18 @@
           },
           {
             "date": "2026-08",
-            "value": 4043691
+            "value": 4043696
+          },
+          {
+            "date": "2026-09",
+            "value": 4045303
+          },
+          {
+            "date": "2026-10",
+            "value": 4051247
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -30065,6 +31589,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -30074,13 +31610,13 @@
       "stateName": "West Virginia",
       "fips": "54",
       "lausLatest": {
-        "date": "2026-08",
+        "date": "2026-10",
         "unemploymentRate": 4,
-        "unemployed": 31269,
-        "employment": 740961,
-        "laborForce": 772230
+        "unemployed": 30531,
+        "employment": 741806,
+        "laborForce": 772337
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": -0.2,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -30238,6 +31774,14 @@
           {
             "date": "2026-08",
             "value": 4
+          },
+          {
+            "date": "2026-09",
+            "value": 4
+          },
+          {
+            "date": "2026-10",
+            "value": 4
           }
         ],
         "unemployed": [
@@ -30363,7 +31907,15 @@
           },
           {
             "date": "2026-08",
-            "value": 31269
+            "value": 31266
+          },
+          {
+            "date": "2026-09",
+            "value": 30652
+          },
+          {
+            "date": "2026-10",
+            "value": 30531
           }
         ],
         "employment": [
@@ -30489,7 +32041,15 @@
           },
           {
             "date": "2026-08",
-            "value": 740961
+            "value": 740970
+          },
+          {
+            "date": "2026-09",
+            "value": 741403
+          },
+          {
+            "date": "2026-10",
+            "value": 741806
           }
         ],
         "laborForce": [
@@ -30615,22 +32175,18 @@
           },
           {
             "date": "2026-08",
-            "value": 772230
+            "value": 772236
+          },
+          {
+            "date": "2026-09",
+            "value": 772055
+          },
+          {
+            "date": "2026-10",
+            "value": 772337
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -30690,6 +32246,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -30699,13 +32267,13 @@
       "stateName": "Wisconsin",
       "fips": "55",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3.2,
-        "unemployed": 102083,
-        "employment": 3046167,
-        "laborForce": 3148250
+        "date": "2026-10",
+        "unemploymentRate": 3.3,
+        "unemployed": 103405,
+        "employment": 3068227,
+        "laborForce": 3171632
       },
-      "unemploymentRateYoYDelta": 0.1,
+      "unemploymentRateYoYDelta": 0.4,
       "warnCoverageStatus": "live",
       "warnCoverage": {
         "sourceStatus": "live",
@@ -30718,7 +32286,7 @@
         },
         "buildStatus": "preserved",
         "dataFreshness": "preserved",
-        "preservedGeneratedAt": "2026-09-08T01:00:31.843Z",
+        "preservedGeneratedAt": "2026-10-07T13:32:55.137Z",
         "preservationReason": null,
         "adapter": "fetchWI",
         "name": "Wisconsin WARN Act Notices",
@@ -30866,6 +32434,14 @@
           {
             "date": "2026-08",
             "value": 3.2
+          },
+          {
+            "date": "2026-09",
+            "value": 3.2
+          },
+          {
+            "date": "2026-10",
+            "value": 3.3
           }
         ],
         "unemployed": [
@@ -30991,7 +32567,15 @@
           },
           {
             "date": "2026-08",
-            "value": 102083
+            "value": 102081
+          },
+          {
+            "date": "2026-09",
+            "value": 102199
+          },
+          {
+            "date": "2026-10",
+            "value": 103405
           }
         ],
         "employment": [
@@ -31117,7 +32701,15 @@
           },
           {
             "date": "2026-08",
-            "value": 3046167
+            "value": 3046203
+          },
+          {
+            "date": "2026-09",
+            "value": 3056192
+          },
+          {
+            "date": "2026-10",
+            "value": 3068227
           }
         ],
         "laborForce": [
@@ -31243,22 +32835,18 @@
           },
           {
             "date": "2026-08",
-            "value": 3148250
+            "value": 3148284
+          },
+          {
+            "date": "2026-09",
+            "value": 3158391
+          },
+          {
+            "date": "2026-10",
+            "value": 3171632
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 8,
-            "employees": 736,
-            "employeesPer10kLaborForce": 2.37
-          },
-          {
-            "date": "2025-10",
-            "notices": 3,
-            "employees": 192,
-            "employeesPer10kLaborForce": 0.61
-          },
           {
             "date": "2025-11",
             "notices": 6,
@@ -31318,6 +32906,18 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
@@ -31327,13 +32927,13 @@
       "stateName": "Wyoming",
       "fips": "56",
       "lausLatest": {
-        "date": "2026-08",
-        "unemploymentRate": 3,
-        "unemployed": 8506,
-        "employment": 276474,
-        "laborForce": 284980
+        "date": "2026-10",
+        "unemploymentRate": 3.1,
+        "unemployed": 8820,
+        "employment": 276620,
+        "laborForce": 285440
       },
-      "unemploymentRateYoYDelta": -0.3,
+      "unemploymentRateYoYDelta": 0.3,
       "warnCoverageStatus": "unavailable",
       "warnCoverage": {
         "sourceStatus": "unavailable",
@@ -31491,6 +33091,14 @@
           {
             "date": "2026-08",
             "value": 3
+          },
+          {
+            "date": "2026-09",
+            "value": 3
+          },
+          {
+            "date": "2026-10",
+            "value": 3.1
           }
         ],
         "unemployed": [
@@ -31616,7 +33224,15 @@
           },
           {
             "date": "2026-08",
-            "value": 8506
+            "value": 8504
+          },
+          {
+            "date": "2026-09",
+            "value": 8604
+          },
+          {
+            "date": "2026-10",
+            "value": 8820
           }
         ],
         "employment": [
@@ -31742,7 +33358,15 @@
           },
           {
             "date": "2026-08",
-            "value": 276474
+            "value": 276478
+          },
+          {
+            "date": "2026-09",
+            "value": 276380
+          },
+          {
+            "date": "2026-10",
+            "value": 276620
           }
         ],
         "laborForce": [
@@ -31868,22 +33492,18 @@
           },
           {
             "date": "2026-08",
-            "value": 284980
+            "value": 284982
+          },
+          {
+            "date": "2026-09",
+            "value": 284984
+          },
+          {
+            "date": "2026-10",
+            "value": 285440
           }
         ],
         "warn": [
-          {
-            "date": "2025-09",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
-          {
-            "date": "2025-10",
-            "notices": 0,
-            "employees": 0,
-            "employeesPer10kLaborForce": 0
-          },
           {
             "date": "2025-11",
             "notices": 0,
@@ -31943,14 +33563,26 @@
             "notices": 0,
             "employees": 0,
             "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-09",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
+          },
+          {
+            "date": "2026-10",
+            "notices": 0,
+            "employees": 0,
+            "employeesPer10kLaborForce": 0
           }
         ]
       }
     }
   ],
   "meta": {
-    "generatedAt": "2026-10-07T13:32:58.672Z",
-    "asOf": "2026-08",
+    "generatedAt": "2026-12-07T17:56:44.746Z",
+    "asOf": "2026-10",
     "source": {
       "name": "BLS Local Area Unemployment Statistics",
       "publisher": "U.S. Bureau of Labor Statistics",
