@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-07T13:33:53.355Z",
+  "generatedAt": "2026-12-07T17:57:32.786Z",
   "source": {
     "name": "Epoch AI — Notable AI Models",
     "publisher": "Epoch AI",
@@ -7,7 +7,7 @@
     "downloadUrl": "https://epoch.ai/data/notable_ai_models.csv",
     "docsUrl": "https://epoch.ai/data/ai-models-documentation",
     "license": "CC BY 4.0",
-    "accessed": "2026-10-07",
+    "accessed": "2026-12-07",
     "caveat": "Training-compute figures are Epoch AI estimates with varying confidence; not all models report compute/cost/power."
   },
   "methodology": {
@@ -18,8 +18,8 @@
     "notes": "Descriptive historical trends only — not a forecast.",
     "recentWindow": {
       "years": 3,
-      "start": "2023-09-30",
-      "end": "2026-09-30"
+      "start": "2023-11-10",
+      "end": "2026-11-10"
     }
   },
   "definitions": {
@@ -32,17 +32,17 @@
     "coverageNote": "Coverage is Epoch AI's 'Notable AI Models' curation — not an exhaustive registry. Labs without compute disclosure and newer open-source releases may be underrepresented in the compute-known subset."
   },
   "counts": {
-    "totalRows": 1078,
-    "withDate": 1078,
-    "withCompute": 540,
-    "withComputeAndDate": 540,
-    "withPower": 219,
+    "totalRows": 1103,
+    "withDate": 1103,
+    "withCompute": 547,
+    "withComputeAndDate": 547,
+    "withPower": 222,
     "withCost": 180,
-    "withOpenWeights": 340,
+    "withOpenWeights": 351,
     "countries": 35,
-    "recentWindowStart": "2023-09-30",
-    "recentWindowEnd": "2026-09-30",
-    "recentWindowCount": 339
+    "recentWindowStart": "2023-11-10",
+    "recentWindowEnd": "2026-11-10",
+    "recentWindowCount": 340
   },
   "models": [
     {
@@ -11198,7 +11198,7 @@
       "parameters": null,
       "computeFlop": 1.001e+25,
       "log10Compute": 25,
-      "trainingCostUsd2023": 13461144.182562498,
+      "trainingCostUsd2023": 13459783.783958904,
       "powerDrawW": 6941464.657305156,
       "frontier": true,
       "openWeights": false,
@@ -12136,7 +12136,7 @@
       "parameters": null,
       "computeFlop": 2.96e+25,
       "log10Compute": 25.471,
-      "trainingCostUsd2023": 31602310.530835517,
+      "trainingCostUsd2023": 31599116.765243717,
       "powerDrawW": null,
       "frontier": true,
       "openWeights": false,
@@ -12747,8 +12747,8 @@
       ],
       "task": "Language modeling/generation,Code generation,Quantitative reasoning,Question answering",
       "parameters": 671000000000,
-      "computeFlop": 3.5e+24,
-      "log10Compute": 24.544,
+      "computeFlop": 3.3e+24,
+      "log10Compute": 24.519,
       "trainingCostUsd2023": 6770000,
       "powerDrawW": null,
       "frontier": false,
@@ -12833,7 +12833,7 @@
       "parameters": null,
       "computeFlop": 3.8e+26,
       "log10Compute": 26.58,
-      "trainingCostUsd2023": 366010627.6281514,
+      "trainingCostUsd2023": 365973638.1761425,
       "powerDrawW": null,
       "frontier": true,
       "openWeights": false,
@@ -13021,7 +13021,7 @@
       "parameters": 2000000000000,
       "computeFlop": 5.18400000000001e+25,
       "log10Compute": 25.715,
-      "trainingCostUsd2023": 44588963.624007165,
+      "trainingCostUsd2023": 44584457.412423134,
       "powerDrawW": 43933454.99810563,
       "frontier": true,
       "openWeights": false,
@@ -13126,8 +13126,8 @@
       ],
       "task": "Language modeling/generation,Code generation,Quantitative reasoning,Question answering",
       "parameters": 671000000000,
-      "computeFlop": 4.020010000000001e+24,
-      "log10Compute": 24.604,
+      "computeFlop": 3.3e+24,
+      "log10Compute": 24.519,
       "trainingCostUsd2023": 6770000,
       "powerDrawW": null,
       "frontier": false,
@@ -13182,7 +13182,7 @@
       "parameters": 3000000000000,
       "computeFlop": 5.0000000000001e+26,
       "log10Compute": 26.699,
-      "trainingCostUsd2023": 387842678.08636147,
+      "trainingCostUsd2023": 387803482.26240134,
       "powerDrawW": null,
       "frontier": true,
       "openWeights": false,
@@ -13535,6 +13535,35 @@
       "link": "https://arxiv.org/abs/2509.17765"
     },
     {
+      "name": "Qwen3-VL-235B-A22B",
+      "organization": "Alibaba",
+      "orgCategory": "Industry",
+      "country": "China",
+      "countries": [
+        "China"
+      ],
+      "date": "2025-09-23",
+      "year": 2025,
+      "decimalYear": 2025.726027,
+      "domains": [
+        "Language",
+        "Vision",
+        "Multimodal",
+        "Video"
+      ],
+      "task": "Language modeling/generation,Question answering,Image Understanding,Video description,Coding,Video understanding,Tool use",
+      "parameters": 235000000000,
+      "computeFlop": 5.038044e+24,
+      "log10Compute": 24.702,
+      "trainingCostUsd2023": null,
+      "powerDrawW": null,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (unrestricted)",
+      "confidence": "Likely",
+      "link": "https://arxiv.org/abs/2511.21631"
+    },
+    {
       "name": "GLM-4.6",
       "organization": "Z.ai (Zhipu AI),Tsinghua University",
       "orgCategory": "Industry,Academia",
@@ -13877,6 +13906,36 @@
       "link": "Eunbi Choi, Kibong Choi, Sehyun Chun, Seokhee Hong, Junwon Hwang, Hyojin Jeon, Ahra Jo, Hyunjik Jo, Yeonsik Jo, Joonkee Kim, Seonghwan Kim, Soyeon Kim, Sunkyoung Kim, Yireun Kim, Yongil Kim, Changhun Lee, Haeju Lee, Jinsik Lee, Kyungmin Lee, Sangha Park, Kwangrok Ryoo, Minju Seo, Sejong Yang, Heuiyeen Yeen, Hwan Chang, Stanley Jungkyu Choi, Yejin Choi, Kyubeen Han, Joonwon Jang, Kijeong Jeon, Geunyeong Jeong, Gerrard Jeongwon Jo, Jiyeon Jung, Daeseong Kim, Dohoon Kim, Dohyun Kim, Hyunseo Kim, Minu Kim, Myoungshin Kim, Youchul Kim, Byungoh Ko, Christopher Lee, Edward Hwayoung Lee, Honglak Lee, Jiyoung Lee, Sangeun Lee, Seungwon Lim, Woohyung Lim, Jueun Mun, Jaewoo Park, Jimin Park, Jinho Park, Yongmin Park, Wooseok Seo, Yongwoo Song, Sihyuk Yi, Kyungjae Yoo, Sangyeon Yoon"
     },
     {
+      "name": "MiMo-V2.5",
+      "organization": "Xiaomi Corp",
+      "orgCategory": "Industry",
+      "country": "China",
+      "countries": [
+        "China"
+      ],
+      "date": "2026-04-22",
+      "year": 2026,
+      "decimalYear": 2026.30411,
+      "domains": [
+        "Language",
+        "Multimodal",
+        "Vision",
+        "Audio",
+        "Video"
+      ],
+      "task": "Language modeling/generation,Question answering,Image Understanding,Video understanding",
+      "parameters": 310000000000,
+      "computeFlop": 4.32e+24,
+      "log10Compute": 24.635,
+      "trainingCostUsd2023": null,
+      "powerDrawW": null,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (unrestricted)",
+      "confidence": "Likely",
+      "link": "https://mimo.xiaomi.com/mimo-v2-5"
+    },
+    {
       "name": "MiMo-V2.5-Pro",
       "organization": "Xiaomi Corp",
       "orgCategory": "Industry",
@@ -14078,8 +14137,8 @@
       ],
       "task": "Language modeling/generation,Chat",
       "parameters": 975000000000,
-      "computeFlop": 1.845e+24,
-      "log10Compute": 24.266,
+      "computeFlop": 1.1e+25,
+      "log10Compute": 25.041,
       "trainingCostUsd2023": null,
       "powerDrawW": null,
       "frontier": false,
@@ -14266,8 +14325,8 @@
       ],
       "task": "Language modeling/generation,Question answering",
       "parameters": null,
-      "computeFlop": 1.0001e+27,
-      "log10Compute": 27,
+      "computeFlop": 9.4e+26,
+      "log10Compute": 26.973,
       "trainingCostUsd2023": null,
       "powerDrawW": 232668778.57984325,
       "frontier": true,
@@ -14293,7 +14352,7 @@
         "Multimodal"
       ],
       "task": "Question answering,Language modeling/generation",
-      "parameters": 748000000000,
+      "parameters": 552000000000,
       "computeFlop": 4.32e+24,
       "log10Compute": 24.635,
       "trainingCostUsd2023": null,
@@ -14303,27 +14362,163 @@
       "accessibility": "Open weights (unrestricted)",
       "confidence": "Likely",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf \n\nhttps://www.deepseek.com/en/news/deepseek-v4-1-flash/"
+    },
+    {
+      "name": "Mistral Large 4",
+      "organization": "Mistral AI",
+      "orgCategory": "Industry",
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "date": "2026-10-06",
+      "year": 2026,
+      "decimalYear": 2026.761644,
+      "domains": [
+        "Language",
+        "Multimodal",
+        "Vision"
+      ],
+      "task": "Language modeling/generation,Question answering,Chat,Coding,Software vulnerability discovery and exploitation",
+      "parameters": 1050000000000,
+      "computeFlop": 1.24e+25,
+      "log10Compute": 25.093,
+      "trainingCostUsd2023": null,
+      "powerDrawW": 8834918.513088368,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (restricted use)",
+      "confidence": "Confident",
+      "link": "https://mistral.ai/news/mistral-large-4/\n\nhttps://mistral.ai/news/mistral-large-4-oss/ \n\nhttps://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf"
+    },
+    {
+      "name": "MAI-Base-2",
+      "organization": "Microsoft",
+      "orgCategory": "Industry",
+      "country": "United States",
+      "countries": [
+        "United States"
+      ],
+      "date": "2026-10-15",
+      "year": 2026,
+      "decimalYear": 2026.786301,
+      "domains": [
+        "Language",
+        "Vision",
+        "Multimodal"
+      ],
+      "task": "Language modeling/generation",
+      "parameters": 2800000000000,
+      "computeFlop": 2.4e+25,
+      "log10Compute": 25.38,
+      "trainingCostUsd2023": null,
+      "powerDrawW": 37192201.92758098,
+      "frontier": false,
+      "openWeights": false,
+      "accessibility": "Unreleased",
+      "confidence": "Confident",
+      "link": "https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf?v=2"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "organization": "DeepSeek",
+      "orgCategory": "Industry",
+      "country": "China",
+      "countries": [
+        "China"
+      ],
+      "date": "2026-10-17",
+      "year": 2026,
+      "decimalYear": 2026.791781,
+      "domains": [
+        "Language",
+        "Multimodal",
+        "Vision"
+      ],
+      "task": "Language modeling/generation,Question answering,Image Understanding,Coding",
+      "parameters": 552000000000,
+      "computeFlop": 4.32e+24,
+      "log10Compute": 24.635,
+      "trainingCostUsd2023": null,
+      "powerDrawW": null,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (unrestricted)",
+      "confidence": "Confident",
+      "link": "https://api-docs.deepseek.com/news/news261017\n\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "name": "Ripple-65B Preview",
+      "organization": "Ricursive Intelligence",
+      "orgCategory": "Industry",
+      "country": null,
+      "countries": [],
+      "date": "2026-11-04",
+      "year": 2026,
+      "decimalYear": 2026.841096,
+      "domains": [
+        "Language"
+      ],
+      "task": "Language modeling/generation,Question answering,Coding",
+      "parameters": 65000000000,
+      "computeFlop": 4.83717e+24,
+      "log10Compute": 24.685,
+      "trainingCostUsd2023": null,
+      "powerDrawW": null,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (unrestricted)",
+      "confidence": "Likely",
+      "link": "https://www.ricursive.com/ripple\n\nhttps://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+    },
+    {
+      "name": "Inkling 2 Small",
+      "organization": "Thinking Machines",
+      "orgCategory": "Industry",
+      "country": "United States",
+      "countries": [
+        "United States"
+      ],
+      "date": "2026-11-05",
+      "year": 2026,
+      "decimalYear": 2026.843836,
+      "domains": [
+        "Language",
+        "Vision",
+        "Multimodal"
+      ],
+      "task": "Language modeling/generation,Question answering,Image Understanding",
+      "parameters": 594000000000,
+      "computeFlop": 2.13418e+23,
+      "log10Compute": 23.329,
+      "trainingCostUsd2023": null,
+      "powerDrawW": 5551438.712653738,
+      "frontier": false,
+      "openWeights": true,
+      "accessibility": "Open weights (unrestricted)",
+      "confidence": "Likely",
+      "link": "https://thinkingmachines.ai/news/inkling-2-small/ \n\nhttps://venturebeat.com/technology/thinking-machines-launches-inkling-2-small-with-near-frontier-performance-on-enterprise-benchmarks"
     }
   ],
   "aggregates": {
     "computeTrend": {
       "overall": {
-        "slopeLog10PerYear": 0.329,
-        "intercept": -643.638,
-        "r2": 0.7615,
-        "doublingTimeMonths": 11,
+        "slopeLog10PerYear": 0.3304,
+        "intercept": -646.4829,
+        "r2": 0.7628,
+        "doublingTimeMonths": 10.9,
         "startYear": 1950,
         "endYear": 2026,
-        "n": 540
+        "n": 547
       },
       "modernEra": {
         "slopeLog10PerYear": 0.6317,
-        "intercept": -1255.4276,
-        "r2": 0.6571,
+        "intercept": -1255.5478,
+        "r2": 0.6637,
         "doublingTimeMonths": 5.7,
         "startYear": 2010,
         "endYear": 2026,
-        "n": 478
+        "n": 485
       },
       "frontierByYear": [
         {
@@ -14678,8 +14873,8 @@
         },
         {
           "year": 2026,
-          "maxLog10Compute": 27,
-          "computeFlop": 1.0001e+27,
+          "maxLog10Compute": 26.973,
+          "computeFlop": 9.4e+26,
           "model": "GPT-6 Astra",
           "organization": "OpenAI"
         }
@@ -14780,8 +14975,8 @@
       {
         "year": 2025,
         "n": 7,
-        "medianCostUsd2023": 44588963.624007165,
-        "maxCostUsd2023": 387842678.08636147,
+        "medianCostUsd2023": 44584457.412423134,
+        "maxCostUsd2023": 387803482.26240134,
         "topModel": "Grok 4"
       },
       {
@@ -14879,8 +15074,8 @@
       },
       {
         "year": 2026,
-        "n": 4,
-        "medianPowerW": 2352799.6134257372,
+        "n": 7,
+        "medianPowerW": 5551438.712653738,
         "maxPowerW": 232668778.57984325
       }
     ],
@@ -14889,12 +15084,12 @@
         "organization": "OpenAI",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 77,
+        "modelCount": 79,
         "computeKnownCount": 23,
         "frontierCount": 8,
         "recentCount": 52,
         "openWeightsCount": 8,
-        "maxComputeFlop": 1.0001e+27,
+        "maxComputeFlop": 9.4e+26,
         "latestDate": "2026-09-29",
         "medianLog10Compute": 22.866
       },
@@ -14915,39 +15110,39 @@
         "organization": "Google DeepMind",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 42,
+        "modelCount": 43,
         "computeKnownCount": 6,
         "frontierCount": 1,
         "recentCount": 32,
         "openWeightsCount": 4,
         "maxComputeFlop": 5.0000000001e+25,
-        "latestDate": "2026-09-30",
+        "latestDate": "2026-11-10",
         "medianLog10Compute": 22.153
       },
       {
         "organization": "Alibaba",
         "orgCategory": "Industry",
         "country": "China",
-        "modelCount": 34,
-        "computeKnownCount": 16,
+        "modelCount": 36,
+        "computeKnownCount": 17,
         "frontierCount": 0,
-        "recentCount": 30,
-        "openWeightsCount": 23,
+        "recentCount": 31,
+        "openWeightsCount": 25,
         "maxComputeFlop": 1.512e+25,
         "latestDate": "2026-08-08",
-        "medianLog10Compute": 24.513
+        "medianLog10Compute": 24.545
       },
       {
         "organization": "Meta AI",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 31,
+        "modelCount": 33,
         "computeKnownCount": 19,
         "frontierCount": 2,
-        "recentCount": 13,
+        "recentCount": 15,
         "openWeightsCount": 21,
         "maxComputeFlop": 5.18400000000001e+25,
-        "latestDate": "2026-09-02",
+        "latestDate": "2026-10-12",
         "medianLog10Compute": 23.74
       },
       {
@@ -14967,27 +15162,27 @@
         "organization": "Anthropic",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 22,
+        "modelCount": 25,
         "computeKnownCount": 3,
         "frontierCount": 2,
-        "recentCount": 20,
+        "recentCount": 23,
         "openWeightsCount": 0,
         "maxComputeFlop": 3.35e+25,
-        "latestDate": "2026-09-28",
+        "latestDate": "2026-11-09",
         "medianLog10Compute": 25.431
       },
       {
         "organization": "Microsoft",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 18,
-        "computeKnownCount": 8,
+        "modelCount": 20,
+        "computeKnownCount": 9,
         "frontierCount": 0,
-        "recentCount": 2,
+        "recentCount": 4,
         "openWeightsCount": 4,
-        "maxComputeFlop": 4.831e+22,
-        "latestDate": "2026-06-02",
-        "medianLog10Compute": 21.021
+        "maxComputeFlop": 2.4e+25,
+        "latestDate": "2026-10-15",
+        "medianLog10Compute": 22.196
       },
       {
         "organization": "Stanford University",
@@ -15048,7 +15243,7 @@
         "modelCount": 12,
         "computeKnownCount": 4,
         "frontierCount": 0,
-        "recentCount": 3,
+        "recentCount": 2,
         "openWeightsCount": 5,
         "maxComputeFlop": 2.25e+22,
         "latestDate": "2025-03-16",
@@ -15066,6 +15261,32 @@
         "maxComputeFlop": 1.12e+23,
         "latestDate": "2022-05-23",
         "medianLog10Compute": 20.776
+      },
+      {
+        "organization": "ByteDance",
+        "orgCategory": "Industry",
+        "country": "China",
+        "modelCount": 11,
+        "computeKnownCount": 2,
+        "frontierCount": 0,
+        "recentCount": 11,
+        "openWeightsCount": 1,
+        "maxComputeFlop": 2.505e+25,
+        "latestDate": "2026-08-05",
+        "medianLog10Compute": 24.771
+      },
+      {
+        "organization": "DeepSeek",
+        "orgCategory": "Industry",
+        "country": "China",
+        "modelCount": 11,
+        "computeKnownCount": 10,
+        "frontierCount": 0,
+        "recentCount": 11,
+        "openWeightsCount": 11,
+        "maxComputeFlop": 9.702e+24,
+        "latestDate": "2026-10-17",
+        "medianLog10Compute": 24.519
       },
       {
         "organization": "Facebook AI Research",
@@ -15094,19 +15315,6 @@
         "medianLog10Compute": 17.138
       },
       {
-        "organization": "DeepSeek",
-        "orgCategory": "Industry",
-        "country": "China",
-        "modelCount": 10,
-        "computeKnownCount": 9,
-        "frontierCount": 0,
-        "recentCount": 10,
-        "openWeightsCount": 10,
-        "maxComputeFlop": 9.702e+24,
-        "latestDate": "2026-09-09",
-        "medianLog10Compute": 24.519
-      },
-      {
         "organization": "University of Oxford",
         "orgCategory": "Academia",
         "country": "United Kingdom",
@@ -15120,30 +15328,17 @@
         "medianLog10Compute": 19.066
       },
       {
-        "organization": "AT&T",
+        "organization": "xAI",
         "orgCategory": "Industry",
         "country": "United States",
-        "modelCount": 9,
-        "computeKnownCount": 2,
-        "frontierCount": 2,
-        "recentCount": 0,
-        "openWeightsCount": 0,
-        "maxComputeFlop": 2810937600000,
-        "latestDate": "2009-09-21",
-        "medianLog10Compute": 11.854
-      },
-      {
-        "organization": "ByteDance",
-        "orgCategory": "Industry",
-        "country": "China",
-        "modelCount": 9,
-        "computeKnownCount": 2,
-        "frontierCount": 0,
+        "modelCount": 10,
+        "computeKnownCount": 4,
+        "frontierCount": 3,
         "recentCount": 9,
         "openWeightsCount": 1,
-        "maxComputeFlop": 2.505e+25,
-        "latestDate": "2026-02-12",
-        "medianLog10Compute": 24.771
+        "maxComputeFlop": 5.0000000000001e+26,
+        "latestDate": "2026-10-14",
+        "medianLog10Compute": 26.008
       }
     ],
     "countryLeaderboard": [
@@ -15151,23 +15346,23 @@
         "country": "United States",
         "countryShort": "United States",
         "iso3": "USA",
-        "modelCount": 696,
-        "computeKnownCount": 333,
+        "modelCount": 710,
+        "computeKnownCount": 335,
         "frontierCount": 78,
-        "recentCount": 203,
-        "openWeightsCount": 202,
-        "maxComputeFlop": 1.0001e+27,
+        "recentCount": 201,
+        "openWeightsCount": 203,
+        "maxComputeFlop": 9.4e+26,
         "orgCount": 282
       },
       {
         "country": "China",
         "countryShort": "China",
         "iso3": "CHN",
-        "modelCount": 189,
-        "computeKnownCount": 102,
+        "modelCount": 196,
+        "computeKnownCount": 105,
         "frontierCount": 4,
         "recentCount": 108,
-        "openWeightsCount": 101,
+        "openWeightsCount": 107,
         "maxComputeFlop": 2.505e+25,
         "orgCount": 92
       },
@@ -15178,7 +15373,7 @@
         "modelCount": 28,
         "computeKnownCount": 20,
         "frontierCount": 1,
-        "recentCount": 16,
+        "recentCount": 15,
         "openWeightsCount": 22,
         "maxComputeFlop": 3.85e+24,
         "orgCount": 17
@@ -15187,25 +15382,13 @@
         "country": "France",
         "countryShort": "France",
         "iso3": "FRA",
-        "modelCount": 50,
-        "computeKnownCount": 28,
+        "modelCount": 52,
+        "computeKnownCount": 29,
         "frontierCount": 1,
-        "recentCount": 8,
-        "openWeightsCount": 27,
-        "maxComputeFlop": 7.74e+23,
+        "recentCount": 9,
+        "openWeightsCount": 29,
+        "maxComputeFlop": 1.24e+25,
         "orgCount": 31
-      },
-      {
-        "country": "United Kingdom",
-        "countryShort": "United Kingdom",
-        "iso3": "GBR",
-        "modelCount": 89,
-        "computeKnownCount": 46,
-        "frontierCount": 9,
-        "recentCount": 5,
-        "openWeightsCount": 16,
-        "maxComputeFlop": 6.31e+23,
-        "orgCount": 39
       },
       {
         "country": "Singapore",
@@ -15218,6 +15401,18 @@
         "openWeightsCount": 10,
         "maxComputeFlop": 3.036551985824e+24,
         "orgCount": 15
+      },
+      {
+        "country": "United Kingdom",
+        "countryShort": "United Kingdom",
+        "iso3": "GBR",
+        "modelCount": 89,
+        "computeKnownCount": 46,
+        "frontierCount": 9,
+        "recentCount": 4,
+        "openWeightsCount": 16,
+        "maxComputeFlop": 6.31e+23,
+        "orgCount": 39
       },
       {
         "country": "Hong Kong",
@@ -15235,37 +15430,13 @@
         "country": "Canada",
         "countryShort": "Canada",
         "iso3": "CAN",
-        "modelCount": 57,
+        "modelCount": 58,
         "computeKnownCount": 27,
         "frontierCount": 7,
         "recentCount": 3,
-        "openWeightsCount": 8,
+        "openWeightsCount": 9,
         "maxComputeFlop": 4.3e+23,
         "orgCount": 35
-      },
-      {
-        "country": "Israel",
-        "countryShort": "Israel",
-        "iso3": "ISR",
-        "modelCount": 12,
-        "computeKnownCount": 8,
-        "frontierCount": 1,
-        "recentCount": 2,
-        "openWeightsCount": 7,
-        "maxComputeFlop": 3.7e+23,
-        "orgCount": 11
-      },
-      {
-        "country": "Japan",
-        "countryShort": "Japan",
-        "iso3": "JPN",
-        "modelCount": 11,
-        "computeKnownCount": 7,
-        "frontierCount": 1,
-        "recentCount": 2,
-        "openWeightsCount": 5,
-        "maxComputeFlop": 2.5562e+23,
-        "orgCount": 10
       },
       {
         "country": "Saudi Arabia",
@@ -15292,16 +15463,28 @@
         "orgCount": 26
       },
       {
-        "country": "Switzerland",
-        "countryShort": "Switzerland",
-        "iso3": "CHE",
+        "country": "Israel",
+        "countryShort": "Israel",
+        "iso3": "ISR",
         "modelCount": 12,
-        "computeKnownCount": 6,
-        "frontierCount": 2,
+        "computeKnownCount": 8,
+        "frontierCount": 1,
         "recentCount": 1,
-        "openWeightsCount": 2,
-        "maxComputeFlop": 478000000000000000,
-        "orgCount": 7
+        "openWeightsCount": 7,
+        "maxComputeFlop": 3.7e+23,
+        "orgCount": 11
+      },
+      {
+        "country": "Japan",
+        "countryShort": "Japan",
+        "iso3": "JPN",
+        "modelCount": 11,
+        "computeKnownCount": 7,
+        "frontierCount": 1,
+        "recentCount": 1,
+        "openWeightsCount": 5,
+        "maxComputeFlop": 2.5562e+23,
+        "orgCount": 10
       },
       {
         "country": "Australia",
@@ -15316,13 +15499,25 @@
         "orgCount": 6
       },
       {
+        "country": "Switzerland",
+        "countryShort": "Switzerland",
+        "iso3": "CHE",
+        "modelCount": 12,
+        "computeKnownCount": 6,
+        "frontierCount": 2,
+        "recentCount": 0,
+        "openWeightsCount": 2,
+        "maxComputeFlop": 478000000000000000,
+        "orgCount": 7
+      },
+      {
         "country": "Finland",
         "countryShort": "Finland",
         "iso3": "FIN",
         "modelCount": 6,
         "computeKnownCount": 2,
         "frontierCount": 0,
-        "recentCount": 1,
+        "recentCount": 0,
         "openWeightsCount": 4,
         "maxComputeFlop": 2.42784e+21,
         "orgCount": 4
@@ -15569,27 +15764,27 @@
       }
     ],
     "accessibilityMix": {
-      "openWeights": 231,
-      "closed": 212,
+      "openWeights": 237,
+      "closed": 213,
       "unknown": 97
     },
     "fullCatalogAccessibilityMix": {
-      "openWeights": 340,
-      "closed": 484,
+      "openWeights": 351,
+      "closed": 498,
       "unknown": 254
     },
     "domainMix": [
       {
         "domain": "Language",
-        "count": 310
+        "count": 317
       },
       {
         "domain": "Vision",
-        "count": 153
+        "count": 159
       },
       {
         "domain": "Multimodal",
-        "count": 46
+        "count": 52
       },
       {
         "domain": "Biology",
@@ -15609,7 +15804,7 @@
       },
       {
         "domain": "Video",
-        "count": 14
+        "count": 16
       },
       {
         "domain": "Robotics",
@@ -15620,12 +15815,12 @@
         "count": 8
       },
       {
-        "domain": "Other",
+        "domain": "Audio",
         "count": 7
       },
       {
-        "domain": "Audio",
-        "count": 6
+        "domain": "Other",
+        "count": 7
       },
       {
         "domain": "Mathematics",
@@ -15660,8 +15855,8 @@
     "openWeightsCount is a proxy for tracked open-release activity only."
   ],
   "meta": {
-    "generatedAt": "2026-10-07T13:33:53.355Z",
-    "asOf": "2026-10-07",
+    "generatedAt": "2026-12-07T17:57:32.786Z",
+    "asOf": "2026-12-07",
     "source": {
       "name": "Epoch AI — Notable AI Models",
       "publisher": "Epoch AI",
